@@ -82,6 +82,8 @@ const homePhase1 = (function () {
   function updateGuidedHelperOutput() {
     const output = document.getElementById('guidedHelperOutput');
     if (!output) return;
+    // Safety answers render right under the safety questions, not below the whole form.
+    const crisisSlot = document.getElementById('guidedCrisisSlot');
 
     const danger = document.getElementById('guidedDanger')?.value;
     const safe = document.getElementById('guidedSafeTonight')?.value;
@@ -90,16 +92,24 @@ const homePhase1 = (function () {
     const concern = document.getElementById('guidedConcern')?.value;
 
     let html = '';
+    let crisisHtml = '';
 
     if (danger === 'yes') {
-      html += '<div class="care-helper-crisis-box"><strong>Immediate physical danger:</strong> Call <strong>911</strong> now. This directory does not provide emergency services.</div>';
-      output.innerHTML = html;
-      output.classList.add('is-visible');
-      return;
+      crisisHtml = '<div class="care-helper-crisis-box"><p><strong>Immediate physical danger:</strong> Call 911 now. This directory does not provide emergency services.</p><div class="care-helper-crisis-box__actions"><a href="tel:911" class="btn-vm-primary btn-vm-crisis">Call 911</a></div></div>';
+    } else if (safe === 'no' || safe === 'unsure') {
+      crisisHtml = '<div class="care-helper-crisis-box"><p><strong>Safety concern tonight:</strong> Call or text 988 for immediate support. Call 911 if there is immediate physical danger.</p><div class="care-helper-crisis-box__actions"><a href="tel:988" class="btn-vm-primary btn-vm-crisis">Call 988</a><a href="sms:988" class="btn-vm-secondary">Text 988</a><a href="tel:911" class="btn-vm-secondary">Call 911</a></div></div>';
     }
 
-    if (safe === 'no' || safe === 'unsure') {
-      html += '<div class="care-helper-crisis-box"><strong>Safety concern tonight:</strong> Consider calling or texting <strong>988</strong> and seeking immediate professional support. Call <strong>911</strong> if there is immediate physical danger.</div>';
+    if (crisisSlot) {
+      crisisSlot.innerHTML = crisisHtml;
+    } else {
+      html += crisisHtml;
+    }
+
+    if (danger === 'yes') {
+      output.innerHTML = html;
+      output.classList.toggle('is-visible', html.length > 0);
+      return;
     }
 
     const hasSearchInput = (setting && setting !== 'unsure') || format || concern;
@@ -142,8 +152,76 @@ const homePhase1 = (function () {
     output.classList.add('is-visible');
   }
 
+  const CRISIS_GROUPS = [
+    { title: 'Mobile crisis teams (they can come to you)', levels: ['Mobile Crisis'], showNotes: true },
+    { title: 'Walk-in crisis care', levels: ['Walk-In Crisis / Urgent', 'Psychiatric Triage'], showNotes: true, showCity: true },
+    // Hotline notes are skipped: some hold internal editing remarks, not family-facing text.
+    { title: 'Other crisis and support lines', levels: ['Crisis Hotline'], showNotes: false },
+  ];
+  let crisisLinesLoaded = false;
+
+  function escText(s) {
+    return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  function crisisLineActions(phone) {
+    const text = /^Text\s+(\S+)\s+to\s+(\d+)/i.exec(phone || '');
+    if (text) {
+      return `<a href="sms:${text[2]}" class="btn-vm-secondary crisis-line__call">Text ${escText(text[1])} to ${text[2]}</a>`;
+    }
+    const digits = String(phone || '').replace(/\D/g, '');
+    if (digits.length < 3) return '';
+    return `<a href="tel:${digits}" class="btn-vm-secondary crisis-line__call">Call ${escText(phone)}</a>`;
+  }
+
+  function formatVerified(iso) {
+    const d = iso ? new Date(`${iso}T12:00:00`) : null;
+    if (!d || Number.isNaN(d.getTime())) return '';
+    return `Last verified ${d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}`;
+  }
+
+  async function loadCrisisLines(container) {
+    try {
+      const res = await fetch('programs.json');
+      if (!res.ok) throw new Error(String(res.status));
+      const data = await res.json();
+      const programs = Array.isArray(data) ? data : data.programs || [];
+      // 988 is already in the static list above.
+      const crisis = programs.filter((p) => p.program_id !== 'crisis-988');
+      container.innerHTML = CRISIS_GROUPS.map((g) => {
+        const rows = crisis.filter((p) => g.levels.includes(p.level_of_care));
+        if (!rows.length) return '';
+        const items = rows.map((p) => {
+          const city = g.showCity ? p.locations?.[0]?.city : '';
+          const details = [p.program_name, city, g.showNotes ? p.notes : ''].filter(Boolean).map(escText).join(' · ');
+          return `<li class="crisis-line"><div class="crisis-line__info"><h4>${escText(p.organization)}</h4><p>${details}</p><p class="crisis-line__verified">${formatVerified(p.last_verified)}</p></div><div class="crisis-line__actions">${crisisLineActions(p.phone)}</div></li>`;
+        }).join('');
+        return `<h3 class="crisis-lines__group">${escText(g.title)}</h3><ul class="crisis-lines__list">${items}</ul>`;
+      }).join('');
+      crisisLinesLoaded = true;
+    } catch (err) {
+      container.innerHTML = '<p class="crisis-lines__error">Local crisis lines could not load. 988 and 911 above always work, and the full list is on the crisis resources page.</p>';
+    }
+  }
+
+  /** Crisis intent: show numbers to call right away instead of a search form. */
+  function showCrisisLines() {
+    const panel = document.getElementById('crisisLines');
+    if (!panel) return false;
+    panel.hidden = false;
+    panel.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
+    panel.focus({ preventScroll: true });
+    const more = document.getElementById('crisisLinesMore');
+    if (more && !crisisLinesLoaded) loadCrisisLines(more);
+    return true;
+  }
+
   function setFlowIntent(intent, cardEl) {
     if (!intent) return;
+    if (intent !== 'crisis') {
+      const panel = document.getElementById('crisisLines');
+      if (panel) panel.hidden = true;
+    }
     document.body.dataset.intent = intent;
     document.body.classList.add('flow-intent-chosen');
 
@@ -432,14 +510,16 @@ const homePhase1 = (function () {
     initPhase1Home: init,
     revealViableSearch: revealSearchSection,
     setFlowIntent,
+    showCrisisLines,
   };
 })();
 
-export const { initPhase1Home, revealViableSearch, setFlowIntent } = homePhase1;
+export const { initPhase1Home, revealViableSearch, setFlowIntent, showCrisisLines } = homePhase1;
 
 // For classic-script (non-module) consumers not yet converted
 if (typeof window !== 'undefined') {
   window.initPhase1Home = initPhase1Home;
   window.revealViableSearch = revealViableSearch;
   window.setFlowIntent = setFlowIntent;
+  window.showCrisisLines = showCrisisLines;
 }
