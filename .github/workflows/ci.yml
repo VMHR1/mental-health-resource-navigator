@@ -63,7 +63,8 @@ jobs:
   e2e:
     name: E2E (shard ${{ matrix.shard }}/4)
     needs: fast
-    runs-on: ubuntu-latest
+    # Pinned: Playwright 1.57 cannot install browsers on ubuntu-latest (26.04). Upgrade Playwright before unpinning.
+    runs-on: ubuntu-24.04
     strategy:
       # One shard failing should not hide results from the others.
       fail-fast: false

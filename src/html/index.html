@@ -37,7 +37,7 @@
   <link rel="manifest" href="/site.webmanifest">
   
   <link rel="stylesheet" href="styles.css?v=13">
-  <link rel="stylesheet" href="phase1-design.css?v=19">
+  <link rel="stylesheet" href="phase1-design.css?v=20">
   <!-- Defer non-critical JS to avoid blocking first paint. Order is preserved. -->
   <script defer src="security.js?v=2"></script>
   <script type="module" src="js/data-validator.js?v=4"></script>
@@ -53,8 +53,8 @@
   <script type="module" src="js/modules/distance.js?v=2"></script>
   <script type="module" src="js/modules/performance.js?v=4"></script>
   <script type="module" src="js/modules/render.js?v=4"></script>
-  <script type="module" src="js/modules/events.js?v=10"></script>
-  <script type="module" src="js/modules/home-phase1.js?v=7"></script>
+  <script type="module" src="js/modules/events.js?v=11"></script>
+  <script type="module" src="js/modules/home-phase1.js?v=8"></script>
   <script type="module" src="js/modules/flow-motion.js?v=2"></script>
   <script type="module" src="js/modules/flow-scroll.js?v=3"></script>
   <script defer src="js/modules/pro-gate.js?v=3"></script>
@@ -155,6 +155,34 @@
           </li>
         </ul>
 
+        <section class="crisis-lines" id="crisisLines" aria-labelledby="crisisLinesTitle" tabindex="-1" hidden>
+          <h2 id="crisisLinesTitle">Crisis lines you can call now</h2>
+          <p class="crisis-lines__lead">If someone is in immediate danger, call 911. Otherwise, call or text 988 any time, day or night.</p>
+          <ul class="crisis-lines__list">
+            <li class="crisis-line">
+              <div class="crisis-line__info">
+                <h3>988 Suicide &amp; Crisis Lifeline</h3>
+                <p>24/7 call or text, all ages.</p>
+              </div>
+              <div class="crisis-line__actions">
+                <a href="tel:988" class="btn-vm-primary btn-vm-crisis">Call 988</a>
+                <a href="sms:988" class="btn-vm-secondary">Text 988</a>
+              </div>
+            </li>
+            <li class="crisis-line">
+              <div class="crisis-line__info">
+                <h3>911</h3>
+                <p>Immediate physical danger or medical emergency.</p>
+              </div>
+              <div class="crisis-line__actions">
+                <a href="tel:911" class="btn-vm-primary btn-vm-crisis">Call 911</a>
+              </div>
+            </li>
+          </ul>
+          <div id="crisisLinesMore"></div>
+          <p class="crisis-lines__foot"><a href="/crisis-resources">More about crisis support</a></p>
+        </section>
+
         <div class="trust-strip" aria-label="Trust principles">
           <div class="trust-row-compact">
           <div class="trust-item">
@@ -214,6 +242,7 @@
               <option value="unsure">Not sure</option>
             </select>
           </label>
+          <div id="guidedCrisisSlot" class="guided-crisis-slot" role="alert"></div>
           <label class="guided-search-field">
             <span>Who needs support?</span>
             <select id="guidedWho">

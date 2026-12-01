@@ -13,7 +13,8 @@ permissions:
 
 jobs:
   update-snapshots:
-    runs-on: ubuntu-latest
+    # Pinned to match the E2E job so snapshot baselines render on the same OS.
+    runs-on: ubuntu-24.04
     
     steps:
       - name: Checkout code

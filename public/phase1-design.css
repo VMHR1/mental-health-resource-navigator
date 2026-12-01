@@ -2548,3 +2548,101 @@ body.navigator-mode-on .navigator-overlay { display: block; }
   line-height: 1.4;
 }
 
+
+/* ——— Crisis lines (crisis intent shows numbers, not a search form) ——— */
+.crisis-lines {
+  margin: 0 0 24px;
+  padding: 22px;
+  background: var(--vm-bg-elevated);
+  border: 1px solid rgba(196, 77, 98, 0.25);
+  border-radius: var(--vm-radius-lg);
+  box-shadow: var(--vm-shadow-md);
+}
+
+.crisis-lines:focus { outline: none; }
+.crisis-lines:focus-visible { outline: 2px solid var(--vm-crisis-deep); outline-offset: 2px; }
+
+.crisis-lines h2 {
+  font-family: var(--vm-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0 0 6px;
+  color: var(--vm-ink);
+}
+
+.crisis-lines__lead {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--vm-muted);
+  max-width: 60ch;
+}
+
+.crisis-lines__group {
+  font-family: var(--vm-display);
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 24px 0 8px;
+  color: var(--vm-ink);
+}
+
+.crisis-lines__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.crisis-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  padding: 14px 0;
+  border-top: 1px solid var(--vm-border-soft);
+}
+
+.crisis-line__info { flex: 1 1 260px; min-width: 0; }
+
+.crisis-line h3,
+.crisis-line h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 2px;
+  color: var(--vm-ink);
+}
+
+.crisis-line p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--vm-muted);
+  text-wrap: pretty;
+}
+
+.crisis-line__verified { margin-top: 2px; font-size: 12px; color: var(--vm-muted-2); }
+
+.crisis-line__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.crisis-lines__error { margin: 16px 0 0; font-size: 14px; color: var(--vm-ink); }
+
+.crisis-lines__foot { margin: 16px 0 0; font-size: 14px; }
+.crisis-lines__foot a { color: var(--vm-crisis-deep); text-underline-offset: 3px; }
+
+@media (max-width: 640px) {
+  .crisis-lines { padding: 18px 16px; }
+  .crisis-line__actions { width: 100%; }
+  .crisis-line__actions > a { flex: 1 1 auto; }
+}
+
+/* Safety answers sit right under the safety questions in the guided helper */
+.guided-crisis-slot { grid-column: 1 / -1; }
+.guided-crisis-slot:empty { display: none; }
+.guided-crisis-slot .care-helper-crisis-box { margin-top: 0; }
+.care-helper-crisis-box p { margin: 0; }
+.care-helper-crisis-box__actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+/* Local lines are secondary so 988 and 911 stay the primary crisis path */
+.crisis-line__call { color: var(--vm-crisis-deep); border-color: rgba(196, 77, 98, 0.35); }
+.crisis-line__call:hover { background: var(--vm-crisis-soft); border-color: var(--vm-crisis); }
+.crisis-line__call:focus-visible { outline: 2px solid var(--vm-crisis-deep); outline-offset: 2px; }

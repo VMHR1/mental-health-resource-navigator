@@ -498,6 +498,10 @@ function setupEventHandlers(options) {
     els.showCrisis.checked = true;
     callbacks.syncTopToggles();
     window.flowMotion?.updateResultsStatusBadge();
+    // Crisis shows numbers to call, not a search form; search stays below for anyone who wants it.
+    if (typeof window.showCrisisLines === "function" && window.showCrisisLines()) {
+      return;
+    }
     if (typeof window.revealViableSearch === "function") {
       window.revealViableSearch({ focusSearch: false });
       return;
