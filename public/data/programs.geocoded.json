@@ -2,7 +2,7 @@
   "metadata": {
     "generated_at": "2026-05-17",
     "notes": "All program records verified 2026-05-17 (links, spot-checks). Newport Academy Dallas removed (closed location).",
-    "generatedAt": "2026-09-28T01:22:09.440Z",
+    "generatedAt": "2026-11-30T23:53:25.233Z",
     "insurance_verified_at": "2025-12-26",
     "insurance_update_notes": "Added accepted_insurance object to each program; insurance was verified from provider websites where publicly stated. One program (Unity Behavioral Health) did not publicly list accepted insurance at time of verification.",
     "insurance_verified_programs": 83,
@@ -16,7 +16,7 @@
     },
     "last_full_verification": "2026-05-18",
     "last_directory_review_notes": "Automated data audit 2026-05-18. See scripts/data-audit-summary.json.",
-    "regional_sync_at": "2026-09-28T01:22:09.440Z",
+    "regional_sync_at": "2026-11-30T23:53:25.233Z",
     "regional_sync_source": "public/data/programs.json",
     "regional_program_count": 112,
     "last_spot_check_fixes": "2026-05-18",
@@ -1388,12 +1388,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Medicare, TRICARE, Cigna, Humana, Blue Cross Blue Shield, Aetna, Traditional Medicaid (under 21), CHIP (under 21) | Types: Commercial (most major), Medicare, Military (TRICARE), Medicaid/CHIP (under 21) | Millwood states it is in-network with most major insurers and notes Traditional Medicaid/CHIP for patients under 21; marketplace/managed Medicaid/managed Medicare may be covered.",
       "verification_source": "https://ubhdenton.com/treatment-services/teens/outpatient-services/",
-      "last_verified": "2026-05-18",
+      "last_verified": "2026-11-30",
       "website": "https://ubhdenton.com/treatment-services/teens/outpatient-services/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-05-18",
+        "last_verified": "2026-11-30",
         "source_url": "https://millwoodhospital.com/admissions/insurance-information/",
         "plans": [
           "Aetna",
@@ -1435,21 +1435,19 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-05-18",
+        "last_verified_at": "2026-11-30",
         "source_urls": [
           "https://ubhdenton.com/treatment-services/teens/outpatient-services/",
           "https://millwoodhospital.com/admissions/insurance-information/"
         ],
         "status": "verified",
-        "notes": "Source site refused the automated fetch (403 bot protection; 403 bot protection). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.767Z",
+        "notes": "Core fields match official source URLs fetched during audit.",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
-          "phone_on_page": false,
+          "phone_on_page": true,
           "city_on_page": true,
-          "org_on_page": false
-        },
-        "last_attempted_at": "2026-09-21",
-        "hold_reason": "bot_blocked"
+          "org_on_page": true
+        }
       },
       "verification_wave": 9
     },
@@ -1619,10 +1617,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: See Texas Health 'Insurance Plans Accepted' list (many commercial, Medicare Advantage, and Medicaid/CHIP plans) | Types: Commercial, Medicare (incl. Medicare Advantage), Medicaid/CHIP (varies by plan/service area) | Texas Health publishes an extensive accepted-insurance list; confirm plan/product and facility/physician network before scheduling.",
       "verification_source": "https://www.texashealth.org/Locations/texas-health-arlington-memorial/THBHCAMH",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-11-30",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-11-30",
         "source_url": "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted",
         "plans": [
           "Medicare"
@@ -1648,14 +1646,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-11-30",
         "source_urls": [
           "https://www.texashealth.org/Locations/texas-health-arlington-memorial/THBHCAMH",
           "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.767Z",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -1761,12 +1759,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Medicare, TRICARE, Cigna, Humana, Blue Cross Blue Shield, Aetna, Traditional Medicaid (under 21), CHIP (under 21) | Types: Commercial (most major), Medicare, Military (TRICARE), Medicaid/CHIP (under 21) | Millwood states it is in-network with most major insurers and notes Traditional Medicaid/CHIP for patients under 21; marketplace/managed Medicaid/managed Medicare may be covered.",
       "verification_source": "https://millwoodhospital.com/locations/branches-excel-fort-worth/",
-      "last_verified": "2026-05-18",
+      "last_verified": "2026-11-30",
       "website": "https://millwoodhospital.com/locations/branches-excel-fort-worth/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-05-18",
+        "last_verified": "2026-11-30",
         "source_url": "https://millwoodhospital.com/admissions/insurance-information/",
         "plans": [
           "Aetna",
@@ -1808,21 +1806,19 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-05-18",
+        "last_verified_at": "2026-11-30",
         "source_urls": [
           "https://millwoodhospital.com/locations/branches-excel-fort-worth/",
           "https://millwoodhospital.com/admissions/insurance-information/"
         ],
         "status": "verified",
-        "notes": "Source site refused the automated fetch (403 bot protection; 403 bot protection). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.767Z",
+        "notes": "Core fields match official source URLs fetched during audit.",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
-          "phone_on_page": false,
-          "city_on_page": false,
-          "org_on_page": false
-        },
-        "last_attempted_at": "2026-09-21",
-        "hold_reason": "bot_blocked"
+          "phone_on_page": true,
+          "city_on_page": true,
+          "org_on_page": true
+        }
       },
       "verification_wave": 9
     },
@@ -2089,10 +2085,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Aetna, Blue Cross Blue Shield, ChampVA, Cigna, Magellan, Meritain Health, Optum, TRICARE, UMR, UnitedHealthcare, Aetna Better Health, Ambetter from Superior HealthPlan, Cook Children’s Health Plan, Molina Medicaid, Parkland Community Health Plan, Superior HealthPlan, WellPoint | Types: Commercial, Medicaid/CHIP plans (listed), Military/Veterans (TRICARE, ChampVA)",
       "verification_source": "https://mindabovematter.com/contact-us/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-11-30",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-11-30",
         "source_url": "https://www.mindabovematter.com/help-faqs",
         "plans": [
           "Aetna",
@@ -2148,14 +2144,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-11-30",
         "source_urls": [
           "https://mindabovematter.com/contact-us/",
           "https://www.mindabovematter.com/help-faqs"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.767Z",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -2285,12 +2281,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/locations/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-11-30",
       "website": "https://connectionswellnessgroup.com/locations/mansfield/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-11-30",
         "source_url": "https://connectionswellnessgroup.com/faqs/",
         "plans": [
           "Aetna",
@@ -2337,7 +2333,7 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-11-30",
         "source_urls": [
           "https://connectionswellnessgroup.com/locations/",
           "https://connectionswellnessgroup.com/locations/mansfield/",
@@ -2345,7 +2341,7 @@
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.767Z",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -2586,10 +2582,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Medicare, TRICARE, Cigna, Humana, Blue Cross Blue Shield, Aetna, Traditional Medicaid (under 21), CHIP (under 21) | Types: Commercial (most major), Medicare, Military (TRICARE), Medicaid/CHIP (under 21) | Millwood states it is in-network with most major insurers and notes Traditional Medicaid/CHIP for patients under 21; marketplace/managed Medicaid/managed Medicare may be covered.",
       "verification_source": "https://millwoodhospital.com/locations/branches-excel-fort-worth/",
-      "last_verified": "2026-05-18",
+      "last_verified": "2026-11-30",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-05-18",
+        "last_verified": "2026-11-30",
         "source_url": "https://millwoodhospital.com/admissions/insurance-information/",
         "plans": [
           "Aetna",
@@ -2631,21 +2627,19 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-05-18",
+        "last_verified_at": "2026-11-30",
         "source_urls": [
           "https://millwoodhospital.com/locations/branches-excel-fort-worth/",
           "https://millwoodhospital.com/admissions/insurance-information/"
         ],
         "status": "verified",
-        "notes": "Source site refused the automated fetch (403 bot protection; 403 bot protection). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.767Z",
+        "notes": "Core fields match official source URLs fetched during audit.",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
-          "phone_on_page": false,
-          "city_on_page": false,
-          "org_on_page": false
-        },
-        "last_attempted_at": "2026-09-21",
-        "hold_reason": "bot_blocked"
+          "phone_on_page": true,
+          "city_on_page": true,
+          "org_on_page": true
+        }
       },
       "verification_wave": 11
     },
@@ -2997,10 +2991,10 @@
       "transportation_available": "N/A",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/services/virtual-care/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-11-30",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-11-30",
         "source_url": "https://connectionswellnessgroup.com/",
         "plans": [
           "Aetna",
@@ -3049,14 +3043,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-11-30",
         "source_urls": [
           "https://connectionswellnessgroup.com/services/virtual-care/",
           "https://connectionswellnessgroup.com/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.767Z",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -3256,13 +3250,13 @@
         ],
         "status": "partially_verified",
         "notes": "Source URL(s) failed this run only (strike 1 of 2): https://unitybehavioral.com/services (404). Prior verification held pending the next run.",
-        "audited_at": "2026-09-21T16:45:03.767Z",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
           "org_on_page": true
         },
-        "last_attempted_at": "2026-09-21",
+        "last_attempted_at": "2026-11-30",
         "hold_reason": "url_failed_single_run"
       },
       "verification_wave": 3
@@ -4366,12 +4360,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Medicare, TRICARE, Cigna, Humana, Blue Cross Blue Shield, Aetna, Traditional Medicaid (under 21), CHIP (under 21) | Types: Commercial (most major), Medicare, Military (TRICARE), Medicaid/CHIP (under 21) | Millwood states it is in-network with most major insurers and notes Traditional Medicaid/CHIP for patients under 21; marketplace/managed Medicaid/managed Medicare may be covered.",
       "verification_source": "https://ubhdenton.com/treatment-services/teens/outpatient-services/",
-      "last_verified": "2026-05-18",
+      "last_verified": "2026-11-30",
       "website": "https://ubhdenton.com/treatment-services/teens/outpatient-services/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-05-18",
+        "last_verified": "2026-11-30",
         "source_url": "https://millwoodhospital.com/admissions/insurance-information/",
         "plans": [
           "Aetna",
@@ -4413,21 +4407,19 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-05-18",
+        "last_verified_at": "2026-11-30",
         "source_urls": [
           "https://ubhdenton.com/treatment-services/teens/outpatient-services/",
           "https://millwoodhospital.com/admissions/insurance-information/"
         ],
         "status": "verified",
-        "notes": "Source site refused the automated fetch (403 bot protection; 403 bot protection). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.767Z",
+        "notes": "Core fields match official source URLs fetched during audit.",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
-          "phone_on_page": false,
+          "phone_on_page": true,
           "city_on_page": true,
-          "org_on_page": false
-        },
-        "last_attempted_at": "2026-09-21",
-        "hold_reason": "bot_blocked"
+          "org_on_page": true
+        }
       },
       "verification_wave": 5
     },
@@ -4880,12 +4872,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Medicare, TRICARE, Cigna, Humana, Blue Cross Blue Shield, Aetna, Traditional Medicaid (under 21), CHIP (under 21) | Types: Commercial (most major), Medicare, Military (TRICARE), Medicaid/CHIP (under 21) | Millwood states it is in-network with most major insurers and notes Traditional Medicaid/CHIP for patients under 21; marketplace/managed Medicaid/managed Medicare may be covered.",
       "verification_source": "https://millwoodhospital.com/locations/branches-excel-fort-worth/",
-      "last_verified": "2026-05-18",
+      "last_verified": "2026-11-30",
       "website": "https://millwoodhospital.com/locations/branches-excel-fort-worth/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-05-18",
+        "last_verified": "2026-11-30",
         "source_url": "https://millwoodhospital.com/admissions/insurance-information/",
         "plans": [
           "Aetna",
@@ -4927,21 +4919,19 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-05-18",
+        "last_verified_at": "2026-11-30",
         "source_urls": [
           "https://millwoodhospital.com/locations/branches-excel-fort-worth/",
           "https://millwoodhospital.com/admissions/insurance-information/"
         ],
         "status": "verified",
-        "notes": "Source site refused the automated fetch (403 bot protection; 403 bot protection). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.767Z",
+        "notes": "Core fields match official source URLs fetched during audit.",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
-          "phone_on_page": false,
-          "city_on_page": false,
-          "org_on_page": false
-        },
-        "last_attempted_at": "2026-09-21",
-        "hold_reason": "bot_blocked"
+          "phone_on_page": true,
+          "city_on_page": true,
+          "org_on_page": true
+        }
       },
       "verification_wave": 5
     },
@@ -5196,10 +5186,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Aetna, Blue Cross Blue Shield, ChampVA, Cigna, Magellan, Meritain Health, Optum, TRICARE, UMR, UnitedHealthcare, Aetna Better Health, Ambetter from Superior HealthPlan, Cook Children’s Health Plan, Molina Medicaid, Parkland Community Health Plan, Superior HealthPlan, WellPoint | Types: Commercial, Medicaid/CHIP plans (listed), Military/Veterans (TRICARE, ChampVA)",
       "verification_source": "https://mindabovematter.com/contact-us/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-11-30",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-11-30",
         "source_url": "https://www.mindabovematter.com/help-faqs",
         "plans": [
           "Aetna",
@@ -5255,14 +5245,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-11-30",
         "source_urls": [
           "https://mindabovematter.com/contact-us/",
           "https://www.mindabovematter.com/help-faqs"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.767Z",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -5386,12 +5376,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/locations/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-11-30",
       "website": "https://connectionswellnessgroup.com/locations/mansfield/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-11-30",
         "source_url": "https://connectionswellnessgroup.com/faqs/",
         "plans": [
           "Aetna",
@@ -5438,7 +5428,7 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-11-30",
         "source_urls": [
           "https://connectionswellnessgroup.com/locations/",
           "https://connectionswellnessgroup.com/locations/mansfield/",
@@ -5446,7 +5436,7 @@
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.767Z",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -6267,13 +6257,13 @@
         ],
         "status": "verified",
         "notes": "Source site refused the automated fetch (403 bot protection). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.767Z",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": false,
           "org_on_page": false
         },
-        "last_attempted_at": "2026-09-21",
+        "last_attempted_at": "2026-11-30",
         "hold_reason": "bot_blocked"
       },
       "verification_wave": 2
@@ -6450,10 +6440,10 @@
       "transportation_available": "N/A",
       "insurance_notes": "N/A (not an insurance-billed service)",
       "verification_source": "https://www.lakesregional.org/get-help/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-11-30",
       "accepted_insurance": {
         "status": "not_applicable",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-11-30"
       },
       "website_url": "https://www.lakesregional.org/get-help/",
       "website_domain": "lakesregional.org",
@@ -6461,13 +6451,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-11-30",
         "source_urls": [
           "https://www.lakesregional.org/get-help/"
         ],
         "status": "verified",
         "notes": "Crisis/navigation entry; contact and hours should be confirmed by phone.",
-        "audited_at": "2026-09-21T16:45:03.767Z",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -6903,13 +6893,13 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Accepts insurance per Children’s Health; contracted plans vary by service—confirm at childrens.com billing/insurance.",
       "verification_source": "Children's Health Eating Disorders: https://www.childrens.com/specialties-services/specialty-centers-and-programs/psychiatry-and-psychology/conditions-and-programs/eating-disorders",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-11-30",
       "service_domains": [
         "eating_disorders"
       ],
       "accepted_insurance": {
         "status": "varies_by_service",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-11-30",
         "source_url": "https://www.childrens.com/patient-families/billing-and-insurance",
         "notes": "Contracted plans vary; verify plan/product with Children’s Health billing."
       },
@@ -6917,14 +6907,14 @@
       "website_domain": "childrens.com",
       "website": "https://www.childrens.com/specialties-services/specialty-centers-and-programs/psychiatry-and-psychology/conditions-and-programs/eating-disorders",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-11-30",
         "source_urls": [
           "https://www.childrens.com/specialties-services/specialty-centers-and-programs/psychiatry-and-psychology/conditions-and-programs/eating-disorders",
           "https://www.childrens.com/patient-families/billing-and-insurance"
         ],
         "status": "partially_verified",
         "notes": "Insurance varies by service/location; confirm with provider.",
-        "audited_at": "2026-09-21T16:45:03.767Z",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -6978,15 +6968,15 @@
           "https://www.walkerwellness.com/about-us/"
         ],
         "status": "partially_verified",
-        "notes": "Source site refused the automated fetch (403 bot protection; 403 bot protection). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.767Z",
+        "notes": "Source URL(s) failed this run only (strike 1 of 2): https://www.walkerwellness.com/contact-us/ (520); https://www.walkerwellness.com/about-us/ (520). Prior verification held pending the next run.",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": false,
           "org_on_page": false
         },
-        "last_attempted_at": "2026-09-21",
-        "hold_reason": "bot_blocked"
+        "last_attempted_at": "2026-11-30",
+        "hold_reason": "url_failed_single_run"
       },
       "verification_wave": 7
     },
@@ -7103,13 +7093,13 @@
         ],
         "status": "verified",
         "notes": "Source site refused the automated fetch (429 rate limited; 429 rate limited). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.768Z",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": false,
           "org_on_page": false
         },
-        "last_attempted_at": "2026-09-21",
+        "last_attempted_at": "2026-11-30",
         "hold_reason": "bot_blocked"
       },
       "verification_wave": 7
@@ -7353,24 +7343,24 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Contact for insurance information",
       "verification_source": "Imagine Programs: https://imagineprograms.net/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-11-30",
       "service_domains": [
         "substance_use"
       ],
       "accepted_insurance": {
         "status": "contact_for_info",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-11-30"
       },
       "website_url": "https://imagineprograms.net/",
       "website_domain": "imagineprograms.net",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-11-30",
         "source_urls": [
           "https://imagineprograms.net/"
         ],
         "status": "partially_verified",
         "notes": "Insurance details require call to admissions.",
-        "audited_at": "2026-09-21T16:45:03.768Z",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -7702,13 +7692,13 @@
         ],
         "status": "partially_verified",
         "notes": "Source URL(s) failed this run only (strike 1 of 2): https://fortbehavioral.com/adolescent-treatment-program-fort-worth-tx/ (500). Prior verification held pending the next run.",
-        "audited_at": "2026-09-21T16:45:03.768Z",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": false,
           "org_on_page": false
         },
-        "last_attempted_at": "2026-09-21",
+        "last_attempted_at": "2026-11-30",
         "hold_reason": "url_failed_single_run"
       },
       "verification_wave": 4
@@ -7792,7 +7782,7 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Contact for insurance information",
       "verification_source": "Sundown Ranch contact: https://sundownranchinc.com/contact/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-11-30",
       "service_domains": [
         "substance_use"
       ],
@@ -7801,18 +7791,18 @@
       ],
       "accepted_insurance": {
         "status": "contact_for_info",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-11-30"
       },
       "website_url": "https://sundownranchinc.com/contact/",
       "website_domain": "sundownranchinc.com",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-11-30",
         "source_urls": [
           "https://sundownranchinc.com/contact/"
         ],
         "status": "partially_verified",
         "notes": "Insurance details require call to admissions.",
-        "audited_at": "2026-09-21T16:45:03.768Z",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -7931,13 +7921,13 @@
         ],
         "status": "verified",
         "notes": "Source site refused the automated fetch (403 bot protection). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.768Z",
+        "audited_at": "2026-11-30T23:53:25.112Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": false,
           "org_on_page": false
         },
-        "last_attempted_at": "2026-09-21",
+        "last_attempted_at": "2026-11-30",
         "hold_reason": "bot_blocked"
       },
       "verification_wave": 0
