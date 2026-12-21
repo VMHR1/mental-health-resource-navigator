@@ -2,7 +2,7 @@
   "metadata": {
     "generated_at": "2026-05-17",
     "notes": "All program records verified 2026-05-17 (links, spot-checks). Newport Academy Dallas removed (closed location).",
-    "generatedAt": "2026-09-28T01:22:09.436Z",
+    "generatedAt": "2026-12-21T20:02:37.087Z",
     "insurance_verified_at": "2025-12-26",
     "insurance_update_notes": "Added accepted_insurance object to each program; insurance was verified from provider websites where publicly stated. One program (Unity Behavioral Health) did not publicly list accepted insurance at time of verification.",
     "insurance_verified_programs": 83,
@@ -15,14 +15,14 @@
       "missing_website_url": 0
     },
     "last_full_verification": "2026-05-18",
-    "last_directory_review_notes": "Automated wave 3 audit 2026-09-21 (112 of 112 programs). See scripts/data-audit-summary.json.",
-    "regional_sync_at": "2026-09-28T01:22:09.436Z",
+    "last_directory_review_notes": "Automated wave 4 audit 2026-12-21 (112 of 112 programs). See scripts/data-audit-summary.json.",
+    "regional_sync_at": "2026-12-21T20:02:37.087Z",
     "regional_sync_source": "public/data/programs.json",
     "regional_program_count": 112,
     "last_spot_check_fixes": "2026-05-18",
     "last_spot_check_fix_notes": "May 2026: Bricolage domain correction, BasePoint location URLs, Unity insurance re-check.",
-    "audit_verified": 84,
-    "audit_partially_verified": 28,
+    "audit_verified": 74,
+    "audit_partially_verified": 38,
     "audit_unable_to_verify": 0,
     "audit_conflicting": 0,
     "last_internet_verification": "2026-05-18",
@@ -32,8 +32,8 @@
     "last_patch_run_id": "bricolage-notes-cleanup-2026-09-27",
     "last_patch_notes": "Copy correction on both Bricolage records: removes outdated domain-history text from the top-level notes and from accepted_insurance.notes, which program pages show to families. Schedule and insurance sentences are the existing text, unchanged. Both listings already point to the correct site (website_url/accepted_insurance.source_url). stamp_verified is false, so neither last_verified nor accepted_insurance.last_verified advances, and no re-verification is claimed.",
     "last_patch_programs": 2,
-    "last_wave_verification": "2026-09-21",
-    "last_wave_verified": 3
+    "last_wave_verification": "2026-12-21",
+    "last_wave_verified": 4
   },
   "programs": [
     {
@@ -58,10 +58,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: See Children’s Health contracted insurance plans (varies by service/location); verify plan/product | Types: Commercial (many), Medicaid/CHIP (some), Other government programs (varies) | Children’s Health directs families to its billing/insurance resources and contracted plans; confirm plan/product and department.",
       "verification_source": "Children’s Health Day Treatment Program page: https://www.childrens.com/specialties-services/specialty-centers-and-programs/psychiatry-day-treatment-program",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.childrens.com/patient-families/billing-and-insurance",
         "plans": [],
         "types": [
@@ -84,14 +84,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.childrens.com/specialties-services/specialty-centers-and-programs/psychiatry-day-treatment-program",
           "https://www.childrens.com/patient-families/billing-and-insurance"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -123,10 +123,10 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Aetna, Ambetter, Blue Cross Blue Shield, Cigna, ComPsych, Magellan, Medicare, Medicaid, Molina, Optum, Superior, TRICARE, UMR, UnitedHealthcare | Types: Commercial, Medicare, Medicaid/CHIP plans (listed), Military (TRICARE) | Dallas Behavioral lists accepted insurance providers; confirm plan/product and authorization requirements.",
       "verification_source": "Dallas Behavioral official site (assessment line): https://www.dallasbehavioral.com/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.dallasbehavioral.com/programs/",
         "plans": [
           "Aetna",
@@ -180,18 +180,18 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.dallasbehavioral.com/",
           "https://www.dallasbehavioral.com/programs/"
         ],
-        "status": "verified",
-        "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "status": "partially_verified",
+        "notes": "Phone not found on fetched source page. City not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
-          "city_on_page": true,
-          "org_on_page": true
+          "phone_on_page": false,
+          "city_on_page": false,
+          "org_on_page": false
         }
       },
       "verification_wave": 6
@@ -218,10 +218,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: See Texas Health 'Insurance Plans Accepted' list (many commercial, Medicare Advantage, and Medicaid/CHIP plans) | Types: Commercial, Medicare (incl. Medicare Advantage), Medicaid/CHIP (varies by plan/service area) | Texas Health publishes an extensive accepted-insurance list; confirm plan/product and facility/physician network before scheduling.",
       "verification_source": "Texas Health Behavioral Health Center Richardson page: https://www.texashealth.org/Locations/texas-health-cityline/THBHCR",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted",
         "plans": [
           "Medicare"
@@ -247,14 +247,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.texashealth.org/Locations/texas-health-cityline/THBHCR",
           "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted"
         ],
         "status": "partially_verified",
         "notes": "Phone not found on fetched source page. City not found on fetched source page.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": false,
@@ -285,12 +285,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Aetna, Evernorth (Cigna/Evernorth), Cigna, Magellan | Types: Commercial | Reflections shows major insurer networks on its site; confirm plan/product and authorization requirements with admissions.",
       "verification_source": "https://reflectionslifestyle.com/contact/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://reflectionslifestyle.com/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://reflectionslifestyle.com/",
         "plans": [
           "Aetna",
@@ -317,18 +317,18 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://reflectionslifestyle.com/contact/",
           "https://reflectionslifestyle.com/"
         ],
-        "status": "verified",
-        "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "status": "partially_verified",
+        "notes": "Phone not found on fetched source page. City not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
-          "city_on_page": true,
-          "org_on_page": true
+          "phone_on_page": false,
+          "city_on_page": false,
+          "org_on_page": false
         }
       },
       "verification_wave": 0
@@ -355,12 +355,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Aetna, Evernorth (Cigna/Evernorth), Cigna, Magellan | Types: Commercial | Reflections shows major insurer networks on its site; confirm plan/product and authorization requirements with admissions.",
       "verification_source": "https://reflectionslifestyle.com/contact/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://reflectionslifestyle.com/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://reflectionslifestyle.com/",
         "plans": [
           "Aetna",
@@ -387,18 +387,18 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://reflectionslifestyle.com/contact/",
           "https://reflectionslifestyle.com/"
         ],
-        "status": "verified",
-        "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "status": "partially_verified",
+        "notes": "Phone not found on fetched source page. City not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
-          "city_on_page": true,
-          "org_on_page": true
+          "phone_on_page": false,
+          "city_on_page": false,
+          "org_on_page": false
         }
       },
       "verification_wave": 6
@@ -425,12 +425,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Most major insurance providers (in-network) | Types: Commercial (most major), Out-of-network sometimes possible | Carrollton Springs states it is in-network with most major insurers and can sometimes work out-of-network; call to confirm coverage.",
       "verification_source": "https://www.carrolltonsprings.com/locations/frisco-tx/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carrolltonsprings.com/locations/frisco-tx/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carrolltonsprings.com/resources/accepted-insurance/",
         "plans": [],
         "types": [
@@ -451,14 +451,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carrolltonsprings.com/locations/frisco-tx/",
           "https://www.carrolltonsprings.com/resources/accepted-insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -489,12 +489,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Most major insurance providers (in-network) | Types: Commercial (most major), Out-of-network sometimes possible | Carrollton Springs states it is in-network with most major insurers and can sometimes work out-of-network; call to confirm coverage.",
       "verification_source": "https://www.carrolltonsprings.com/locations/mckinney-tx/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carrolltonsprings.com/locations/mckinney-tx/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carrolltonsprings.com/resources/accepted-insurance/",
         "plans": [],
         "types": [
@@ -515,14 +515,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carrolltonsprings.com/locations/mckinney-tx/",
           "https://www.carrolltonsprings.com/resources/accepted-insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -553,12 +553,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: See Texas Health 'Insurance Plans Accepted' list (many commercial, Medicare Advantage, and Medicaid/CHIP plans) | Types: Commercial, Medicare (incl. Medicare Advantage), Medicaid/CHIP (varies by plan/service area) | Texas Health publishes an extensive accepted-insurance list; confirm plan/product and facility/physician network before scheduling.",
       "verification_source": "https://www.texashealth.org/Locations/texas-health-plano/THBHP",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.texashealth.org/Locations/texas-health-plano/THBHP",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted",
         "plans": [
           "Medicare"
@@ -584,14 +584,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.texashealth.org/Locations/texas-health-plano/THBHP",
           "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -622,12 +622,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/locations/mckinney/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://connectionswellnessgroup.com/locations/mckinney/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://connectionswellnessgroup.com/faqs/",
         "plans": [
           "Aetna",
@@ -674,14 +674,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://connectionswellnessgroup.com/locations/mckinney/",
           "https://connectionswellnessgroup.com/faqs/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -712,12 +712,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/locations/plano/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://connectionswellnessgroup.com/locations/plano/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://connectionswellnessgroup.com/faqs/",
         "plans": [
           "Aetna",
@@ -764,14 +764,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://connectionswellnessgroup.com/locations/plano/",
           "https://connectionswellnessgroup.com/faqs/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -802,12 +802,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Aetna, Evernorth (Cigna/Evernorth), Cigna, Magellan | Types: Commercial | Reflections shows major insurer networks on its site; confirm plan/product and authorization requirements with admissions.",
       "verification_source": "https://reflectionslifestyle.com/contact/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://reflectionslifestyle.com/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://reflectionslifestyle.com/",
         "plans": [
           "Aetna",
@@ -834,18 +834,18 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://reflectionslifestyle.com/contact/",
           "https://reflectionslifestyle.com/"
         ],
-        "status": "verified",
-        "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "status": "partially_verified",
+        "notes": "Phone not found on fetched source page. City not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
-          "city_on_page": true,
-          "org_on_page": true
+          "phone_on_page": false,
+          "city_on_page": false,
+          "org_on_page": false
         }
       },
       "verification_wave": 7
@@ -873,12 +873,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Most major commercial insurance, Medicaid | Types: Commercial, Medicaid | Hours Mon–Fri 8:00 AM–5:00 PM per location page. Call to verify plan.",
       "verification_source": "Carrus Care: https://www.carruscarebehavioral.com/friscotx",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carruscarebehavioral.com/friscotx",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carruscarebehavioral.com/friscotx",
         "plans": [],
         "types": [
@@ -899,13 +899,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carruscarebehavioral.com/friscotx"
         ],
         "status": "partially_verified",
         "notes": "Phone not found on fetched source page.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": true,
@@ -937,12 +937,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Most major commercial insurance, Medicaid | Types: Commercial, Medicaid | Hours Mon–Fri 8:00 AM–5:00 PM per location page. Call to verify plan.",
       "verification_source": "Carrus Care: https://www.carruscarebehavioral.com/mckinney",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carruscarebehavioral.com/mckinney",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carruscarebehavioral.com/mckinney",
         "plans": [],
         "types": [
@@ -963,13 +963,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carruscarebehavioral.com/mckinney"
         ],
         "status": "partially_verified",
         "notes": "Phone not found on fetched source page.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": true,
@@ -1001,12 +1001,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Most major commercial insurance, Medicaid | Types: Commercial, Medicaid | Hours Mon–Fri 8:00 AM–5:00 PM per location page. Call to verify plan.",
       "verification_source": "Carrus Care: https://www.carruscarebehavioral.com/plano",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carruscarebehavioral.com/plano",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carruscarebehavioral.com/plano",
         "plans": [],
         "types": [
@@ -1027,15 +1027,15 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carruscarebehavioral.com/plano"
         ],
         "status": "partially_verified",
-        "notes": "Some fields could not be confirmed automatically.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "notes": "Phone not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
+          "phone_on_page": false,
           "city_on_page": true,
           "org_on_page": true
         }
@@ -1064,12 +1064,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "In-network with most major commercial plans per basepointacademy.com/insurance/; call 972-357-1749 to verify benefits for your plan.",
       "verification_source": "BasePoint Academy McKinney: https://basepointacademy.com/locations/mckinney/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://basepointacademy.com/locations/mckinney/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://basepointacademy.com/insurance/",
         "plans": [
           "Aetna",
@@ -1105,14 +1105,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://basepointacademy.com/locations/mckinney/",
           "https://basepointacademy.com/insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -1143,12 +1143,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "In-network with most major commercial plans per basepointacademy.com/insurance/; call 972-357-1749 to verify benefits for your plan.",
       "verification_source": "BasePoint Academy Frisco: https://basepointacademy.com/locations/frisco/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://basepointacademy.com/locations/frisco/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://basepointacademy.com/insurance/",
         "plans": [
           "Aetna",
@@ -1184,14 +1184,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://basepointacademy.com/locations/frisco/",
           "https://basepointacademy.com/insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -1222,12 +1222,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/denton/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://connectionswellnessgroup.com/denton/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://connectionswellnessgroup.com/faqs/",
         "plans": [
           "Aetna",
@@ -1274,14 +1274,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://connectionswellnessgroup.com/denton/",
           "https://connectionswellnessgroup.com/faqs/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -1313,12 +1313,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Medicare, TRICARE, Cigna, Humana, Blue Cross Blue Shield, Aetna, Traditional Medicaid (under 21), CHIP (under 21) | Types: Commercial (most major), Medicare, Military (TRICARE), Medicaid/CHIP (under 21) | Millwood states it is in-network with most major insurers and notes Traditional Medicaid/CHIP for patients under 21; marketplace/managed Medicaid/managed Medicare may be covered.",
       "verification_source": "https://ubhdenton.com/treatment-services/teens/outpatient-services/",
-      "last_verified": "2026-05-18",
+      "last_verified": "2026-12-21",
       "website": "https://ubhdenton.com/treatment-services/teens/outpatient-services/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-05-18",
+        "last_verified": "2026-12-21",
         "source_url": "https://millwoodhospital.com/admissions/insurance-information/",
         "plans": [
           "Aetna",
@@ -1360,21 +1360,19 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-05-18",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://ubhdenton.com/treatment-services/teens/outpatient-services/",
           "https://millwoodhospital.com/admissions/insurance-information/"
         ],
         "status": "verified",
-        "notes": "Source site refused the automated fetch (403 bot protection; 403 bot protection). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.762Z",
+        "notes": "Core fields match official source URLs fetched during audit.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": false,
+          "phone_on_page": true,
           "city_on_page": true,
-          "org_on_page": false
-        },
-        "last_attempted_at": "2026-09-21",
-        "hold_reason": "bot_blocked"
+          "org_on_page": true
+        }
       },
       "verification_wave": 9
     },
@@ -1400,12 +1398,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Aetna, Ambetter, Blue Cross Blue Shield, Baylor Scott & White, Cigna, Humana, UnitedHealthcare | Types: Commercial (in-network) | Does not accept Medicaid; verify via bricolagebehavioral.com/insurance-verification/",
       "verification_source": "Bricolage Behavioral Health PHP: https://bricolagebehavioral.com/partial-hospitalization-program/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://bricolagebehavioral.com/partial-hospitalization-program/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://bricolagebehavioral.com/frequently-asked-questions/",
         "plans": [
           "Aetna",
@@ -1430,14 +1428,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://bricolagebehavioral.com/partial-hospitalization-program/",
           "https://bricolagebehavioral.com/frequently-asked-questions/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -1469,12 +1467,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Most major commercial insurance, Medicaid | Types: Commercial, Medicaid | Hours Mon–Fri 8:00 AM–5:00 PM per location page. Call to verify plan.",
       "verification_source": "Carrus Care: https://www.carruscarebehavioral.com/flowermound",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carruscarebehavioral.com/flowermound",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carruscarebehavioral.com/flowermound",
         "plans": [],
         "types": [
@@ -1495,15 +1493,15 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carruscarebehavioral.com/flowermound"
         ],
         "status": "partially_verified",
-        "notes": "Some fields could not be confirmed automatically.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "notes": "Phone not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
+          "phone_on_page": false,
           "city_on_page": true,
           "org_on_page": true
         }
@@ -1532,10 +1530,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: See Texas Health 'Insurance Plans Accepted' list (many commercial, Medicare Advantage, and Medicaid/CHIP plans) | Types: Commercial, Medicare (incl. Medicare Advantage), Medicaid/CHIP (varies by plan/service area) | Texas Health publishes an extensive accepted-insurance list; confirm plan/product and facility/physician network before scheduling.",
       "verification_source": "https://www.texashealth.org/Locations/texas-health-arlington-memorial/THBHCAMH",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted",
         "plans": [
           "Medicare"
@@ -1561,14 +1559,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.texashealth.org/Locations/texas-health-arlington-memorial/THBHCAMH",
           "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -1599,10 +1597,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: See Texas Health 'Insurance Plans Accepted' list (many commercial, Medicare Advantage, and Medicaid/CHIP plans) | Types: Commercial, Medicare (incl. Medicare Advantage), Medicaid/CHIP (varies by plan/service area) | Texas Health publishes an extensive accepted-insurance list; confirm plan/product and facility/physician network before scheduling.",
       "verification_source": "https://www.texashealth.org/Locations/texas-health-heb/THBHHEB",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted",
         "plans": [
           "Medicare"
@@ -1628,14 +1626,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.texashealth.org/Locations/texas-health-heb/THBHHEB",
           "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -1666,12 +1664,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Medicare, TRICARE, Cigna, Humana, Blue Cross Blue Shield, Aetna, Traditional Medicaid (under 21), CHIP (under 21) | Types: Commercial (most major), Medicare, Military (TRICARE), Medicaid/CHIP (under 21) | Millwood states it is in-network with most major insurers and notes Traditional Medicaid/CHIP for patients under 21; marketplace/managed Medicaid/managed Medicare may be covered.",
       "verification_source": "https://millwoodhospital.com/locations/branches-excel-fort-worth/",
-      "last_verified": "2026-05-18",
+      "last_verified": "2026-12-21",
       "website": "https://millwoodhospital.com/locations/branches-excel-fort-worth/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-05-18",
+        "last_verified": "2026-12-21",
         "source_url": "https://millwoodhospital.com/admissions/insurance-information/",
         "plans": [
           "Aetna",
@@ -1713,21 +1711,19 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-05-18",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://millwoodhospital.com/locations/branches-excel-fort-worth/",
           "https://millwoodhospital.com/admissions/insurance-information/"
         ],
         "status": "verified",
-        "notes": "Source site refused the automated fetch (403 bot protection; 403 bot protection). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "notes": "Core fields match official source URLs fetched during audit.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": false,
-          "city_on_page": false,
-          "org_on_page": false
-        },
-        "last_attempted_at": "2026-09-21",
-        "hold_reason": "bot_blocked"
+          "phone_on_page": true,
+          "city_on_page": true,
+          "org_on_page": true
+        }
       },
       "verification_wave": 9
     },
@@ -1753,12 +1749,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Most major insurance providers (in-network) | Types: Commercial (most major), Out-of-network sometimes possible | Mesa Springs states it is in-network with most major insurers and can sometimes work out-of-network; call to confirm coverage.",
       "verification_source": "https://www.mesasprings.com/locations/innovations-locations/arlington-tx/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.mesasprings.com/locations/innovations-locations/arlington-tx/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.mesasprings.com/resources/accepted-insurance/",
         "plans": [],
         "types": [
@@ -1779,14 +1775,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.mesasprings.com/locations/innovations-locations/arlington-tx/",
           "https://www.mesasprings.com/resources/accepted-insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -1817,12 +1813,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Most major insurance providers (in-network) | Types: Commercial (most major), Out-of-network sometimes possible | Mesa Springs states it is in-network with most major insurers and can sometimes work out-of-network; call to confirm coverage.",
       "verification_source": "https://www.mesasprings.com/locations/innovations-locations/fort-worth-camp-bowie-blvd/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.mesasprings.com/locations/innovations-locations/fort-worth-camp-bowie-blvd/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.mesasprings.com/resources/accepted-insurance/",
         "plans": [],
         "types": [
@@ -1843,14 +1839,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.mesasprings.com/locations/innovations-locations/fort-worth-camp-bowie-blvd/",
           "https://www.mesasprings.com/resources/accepted-insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -1881,10 +1877,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Aetna, Blue Cross Blue Shield, ChampVA, Cigna, Magellan, Meritain Health, Optum, TRICARE, UMR, UnitedHealthcare, Aetna Better Health, Ambetter from Superior HealthPlan, Cook Children’s Health Plan, Molina Medicaid, Parkland Community Health Plan, Superior HealthPlan, WellPoint | Types: Commercial, Medicaid/CHIP plans (listed), Military/Veterans (TRICARE, ChampVA)",
       "verification_source": "https://mindabovematter.com/contact-us/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.mindabovematter.com/help-faqs",
         "plans": [
           "Aetna",
@@ -1940,14 +1936,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://mindabovematter.com/contact-us/",
           "https://www.mindabovematter.com/help-faqs"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -1978,10 +1974,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Aetna, Blue Cross Blue Shield, ChampVA, Cigna, Magellan, Meritain Health, Optum, TRICARE, UMR, UnitedHealthcare, Aetna Better Health, Ambetter from Superior HealthPlan, Cook Children’s Health Plan, Molina Medicaid, Parkland Community Health Plan, Superior HealthPlan, WellPoint | Types: Commercial, Medicaid/CHIP plans (listed), Military/Veterans (TRICARE, ChampVA)",
       "verification_source": "https://mindabovematter.com/contact-us/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.mindabovematter.com/help-faqs",
         "plans": [
           "Aetna",
@@ -2037,14 +2033,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://mindabovematter.com/contact-us/",
           "https://www.mindabovematter.com/help-faqs"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -2075,12 +2071,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/locations/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://connectionswellnessgroup.com/locations/keller/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://connectionswellnessgroup.com/faqs/",
         "plans": [
           "Aetna",
@@ -2127,7 +2123,7 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://connectionswellnessgroup.com/locations/",
           "https://connectionswellnessgroup.com/locations/keller/",
@@ -2135,7 +2131,7 @@
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -2166,12 +2162,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/locations/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://connectionswellnessgroup.com/locations/mansfield/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://connectionswellnessgroup.com/faqs/",
         "plans": [
           "Aetna",
@@ -2218,7 +2214,7 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://connectionswellnessgroup.com/locations/",
           "https://connectionswellnessgroup.com/locations/mansfield/",
@@ -2226,7 +2222,7 @@
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -2258,12 +2254,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Most major commercial insurance, Medicaid | Types: Commercial, Medicaid | Hours Mon–Fri 8:00 AM–5:00 PM per location page. Call to verify plan.",
       "verification_source": "Carrus Care: https://www.carruscarebehavioral.com/mansfield",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carruscarebehavioral.com/mansfield",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carruscarebehavioral.com/mansfield",
         "plans": [],
         "types": [
@@ -2284,15 +2280,15 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carruscarebehavioral.com/mansfield"
         ],
         "status": "partially_verified",
-        "notes": "Some fields could not be confirmed automatically.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "notes": "Phone not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
+          "phone_on_page": false,
           "city_on_page": true,
           "org_on_page": true
         }
@@ -2322,12 +2318,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Most major commercial insurance, Medicaid | Types: Commercial, Medicaid | Hours Mon–Fri 8:00 AM–5:00 PM per location page. Call to verify plan.",
       "verification_source": "Carrus Care: https://www.carruscarebehavioral.com/keller",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carruscarebehavioral.com/keller",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carruscarebehavioral.com/keller",
         "plans": [],
         "types": [
@@ -2348,15 +2344,15 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carruscarebehavioral.com/keller"
         ],
         "status": "partially_verified",
-        "notes": "Some fields could not be confirmed automatically.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "notes": "Phone not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
+          "phone_on_page": false,
           "city_on_page": true,
           "org_on_page": true
         }
@@ -2386,10 +2382,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: See Cook Children’s 'Insurance Plans' list (includes many commercial plans and some Medicaid/CHIP products) | Types: Commercial (many), Medicaid/CHIP (some products) | Cook Children’s recommends contacting the insurer to verify coverage; not all products are contracted for each listed plan.",
       "verification_source": "https://www.cookchildrens.org/services/behavioral-health/contact-us/psychiatry-fort-worth/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.cookchildrens.org/patients-families/billing-insurance/insurance-plans/",
         "plans": [
           "Medicaid"
@@ -2413,14 +2409,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.cookchildrens.org/services/behavioral-health/contact-us/psychiatry-fort-worth/",
           "https://www.cookchildrens.org/patients-families/billing-insurance/insurance-plans/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -2451,10 +2447,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Medicare, TRICARE, Cigna, Humana, Blue Cross Blue Shield, Aetna, Traditional Medicaid (under 21), CHIP (under 21) | Types: Commercial (most major), Medicare, Military (TRICARE), Medicaid/CHIP (under 21) | Millwood states it is in-network with most major insurers and notes Traditional Medicaid/CHIP for patients under 21; marketplace/managed Medicaid/managed Medicare may be covered.",
       "verification_source": "https://millwoodhospital.com/locations/branches-excel-fort-worth/",
-      "last_verified": "2026-05-18",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-05-18",
+        "last_verified": "2026-12-21",
         "source_url": "https://millwoodhospital.com/admissions/insurance-information/",
         "plans": [
           "Aetna",
@@ -2496,21 +2492,19 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-05-18",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://millwoodhospital.com/locations/branches-excel-fort-worth/",
           "https://millwoodhospital.com/admissions/insurance-information/"
         ],
         "status": "verified",
-        "notes": "Source site refused the automated fetch (403 bot protection; 403 bot protection). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "notes": "Core fields match official source URLs fetched during audit.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": false,
-          "city_on_page": false,
-          "org_on_page": false
-        },
-        "last_attempted_at": "2026-09-21",
-        "hold_reason": "bot_blocked"
+          "phone_on_page": true,
+          "city_on_page": true,
+          "org_on_page": true
+        }
       },
       "verification_wave": 11
     },
@@ -2536,12 +2530,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "In-network with most major commercial plans per basepointacademy.com/insurance/; call 972-357-1749 to verify benefits for your plan.",
       "verification_source": "BasePoint Academy Forney: https://basepointacademy.com/locations/forney/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://basepointacademy.com/locations/forney/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://basepointacademy.com/insurance/",
         "plans": [
           "Aetna",
@@ -2577,14 +2571,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://basepointacademy.com/locations/forney/",
           "https://basepointacademy.com/insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -2615,10 +2609,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/locations/rockwall/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://connectionswellnessgroup.com/faqs/",
         "plans": [
           "Aetna",
@@ -2665,14 +2659,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://connectionswellnessgroup.com/locations/rockwall/",
           "https://connectionswellnessgroup.com/faqs/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -2704,12 +2698,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Most major commercial insurance, Medicaid | Types: Commercial, Medicaid | Hours Mon–Fri 8:00 AM–5:00 PM per location page. Call to verify plan.",
       "verification_source": "Carrus Care: https://www.carruscarebehavioral.com/sherman",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carruscarebehavioral.com/sherman",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carruscarebehavioral.com/sherman",
         "plans": [],
         "types": [
@@ -2730,13 +2724,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carruscarebehavioral.com/sherman"
         ],
         "status": "partially_verified",
         "notes": "Phone not found on fetched source page.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": true,
@@ -2768,10 +2762,10 @@
       "transportation_available": "N/A",
       "insurance_notes": "In-network with most major commercial plans per basepointacademy.com/insurance/; call 972-357-1749 to verify benefits for your plan.",
       "verification_source": "BasePoint Academy Virtual: https://basepointacademy.com/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://basepointacademy.com/insurance/",
         "plans": [
           "Aetna",
@@ -2809,14 +2803,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://basepointacademy.com/",
           "https://basepointacademy.com/insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -2848,10 +2842,10 @@
       "transportation_available": "N/A",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/services/virtual-care/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://connectionswellnessgroup.com/",
         "plans": [
           "Aetna",
@@ -2900,14 +2894,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://connectionswellnessgroup.com/services/virtual-care/",
           "https://connectionswellnessgroup.com/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -2938,10 +2932,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: See Children’s Health contracted insurance plans (varies by service/location); verify plan/product | Types: Commercial (many), Medicaid/CHIP (some), Other government programs (varies) | Children’s Health directs families to its billing/insurance resources and contracted plans; confirm plan/product and department.",
       "verification_source": "https://www.childrens.com/specialties-services/specialty-centers-and-programs/psychiatry-and-psychology/who-do-i-call",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.childrens.com/patient-families/billing-and-insurance",
         "plans": [],
         "types": [
@@ -2964,7 +2958,7 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.childrens.com/specialties-services/specialty-centers-and-programs/psychiatry-and-psychology/who-do-i-call",
           "https://www.childrens.com/specialties-services/specialty-centers-and-programs/psychiatry-and-psychology/conditions-and-programs/suicide-behaviors",
@@ -2972,7 +2966,7 @@
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -3003,10 +2997,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Medicaid, Medicare, Most major private insurance plans | Types: Commercial (most major), Medicaid, Medicare | SABHC lists payment options including Medicaid, Medicare, and most major private insurance.",
       "verification_source": "https://sabhc.org/iop/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://sabhc.org/iop/",
         "plans": [
           "Medicaid",
@@ -3035,13 +3029,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://sabhc.org/iop/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -3095,13 +3089,13 @@
         ],
         "status": "partially_verified",
         "notes": "Source URL(s) failed this run only (strike 1 of 2): https://unitybehavioral.com/services (404). Prior verification held pending the next run.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
           "org_on_page": true
         },
-        "last_attempted_at": "2026-09-21",
+        "last_attempted_at": "2026-12-21",
         "hold_reason": "url_failed_single_run"
       },
       "verification_wave": 3
@@ -3128,10 +3122,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: See Texas Health 'Insurance Plans Accepted' list (many commercial, Medicare Advantage, and Medicaid/CHIP plans) | Types: Commercial, Medicare (incl. Medicare Advantage), Medicaid/CHIP (varies by plan/service area) | Texas Health publishes an extensive accepted-insurance list; confirm plan/product and facility/physician network before scheduling.",
       "verification_source": "https://www.texashealth.org/Locations/texas-health-cityline/THBHCR",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted",
         "plans": [
           "Medicare"
@@ -3157,14 +3151,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.texashealth.org/Locations/texas-health-cityline/THBHCR",
           "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted"
         ],
         "status": "partially_verified",
         "notes": "Phone not found on fetched source page. City not found on fetched source page.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": false,
@@ -3196,10 +3190,10 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Aetna, Ambetter, Blue Cross Blue Shield, Cigna, ComPsych, Magellan, Medicare, Medicaid, Molina, Optum, Superior, TRICARE, UMR, UnitedHealthcare | Types: Commercial, Medicare, Medicaid/CHIP plans (listed), Military (TRICARE) | Dallas Behavioral lists accepted insurance providers; confirm plan/product and authorization requirements.",
       "verification_source": "https://www.dallasbehavioral.com/programs/intensive-outpatient-care",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.dallasbehavioral.com/programs/",
         "plans": [
           "Aetna",
@@ -3253,18 +3247,18 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.dallasbehavioral.com/programs/intensive-outpatient-care",
           "https://www.dallasbehavioral.com/programs/"
         ],
-        "status": "verified",
-        "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "status": "partially_verified",
+        "notes": "Phone not found on fetched source page. City not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
-          "city_on_page": true,
-          "org_on_page": true
+          "phone_on_page": false,
+          "city_on_page": false,
+          "org_on_page": false
         }
       },
       "verification_wave": 10
@@ -3291,12 +3285,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Aetna, Evernorth (Cigna/Evernorth), Cigna, Magellan | Types: Commercial | Reflections shows major insurer networks on its site; confirm plan/product and authorization requirements with admissions.",
       "verification_source": "https://reflectionslifestyle.com/contact/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://reflectionslifestyle.com/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://reflectionslifestyle.com/",
         "plans": [
           "Aetna",
@@ -3323,18 +3317,18 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://reflectionslifestyle.com/contact/",
           "https://reflectionslifestyle.com/"
         ],
-        "status": "verified",
-        "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "status": "partially_verified",
+        "notes": "Phone not found on fetched source page. City not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
-          "city_on_page": true,
-          "org_on_page": true
+          "phone_on_page": false,
+          "city_on_page": false,
+          "org_on_page": false
         }
       },
       "verification_wave": 8
@@ -3361,12 +3355,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Most major insurance providers (in-network) | Types: Commercial (most major), Out-of-network sometimes possible | Carrollton Springs states it is in-network with most major insurers and can sometimes work out-of-network; call to confirm coverage.",
       "verification_source": "https://www.carrolltonsprings.com/locations/frisco-tx/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carrolltonsprings.com/locations/frisco-tx/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carrolltonsprings.com/resources/accepted-insurance/",
         "plans": [],
         "types": [
@@ -3387,14 +3381,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carrolltonsprings.com/locations/frisco-tx/",
           "https://www.carrolltonsprings.com/resources/accepted-insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -3425,12 +3419,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Most major insurance providers (in-network) | Types: Commercial (most major), Out-of-network sometimes possible | Carrollton Springs states it is in-network with most major insurers and can sometimes work out-of-network; call to confirm coverage.",
       "verification_source": "https://www.carrolltonsprings.com/locations/mckinney-tx/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carrolltonsprings.com/locations/mckinney-tx/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carrolltonsprings.com/resources/accepted-insurance/",
         "plans": [],
         "types": [
@@ -3451,14 +3445,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carrolltonsprings.com/locations/mckinney-tx/",
           "https://www.carrolltonsprings.com/resources/accepted-insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -3489,10 +3483,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: See Texas Health 'Insurance Plans Accepted' list (many commercial, Medicare Advantage, and Medicaid/CHIP plans) | Types: Commercial, Medicare (incl. Medicare Advantage), Medicaid/CHIP (varies by plan/service area) | Texas Health publishes an extensive accepted-insurance list; confirm plan/product and facility/physician network before scheduling.",
       "verification_source": "https://www.texashealth.org/Locations/texas-health-frisco/THBHCFR",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted",
         "plans": [
           "Medicare"
@@ -3518,14 +3512,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.texashealth.org/Locations/texas-health-frisco/THBHCFR",
           "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -3556,12 +3550,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: See Texas Health 'Insurance Plans Accepted' list (many commercial, Medicare Advantage, and Medicaid/CHIP plans) | Types: Commercial, Medicare (incl. Medicare Advantage), Medicaid/CHIP (varies by plan/service area) | Texas Health publishes an extensive accepted-insurance list; confirm plan/product and facility/physician network before scheduling.",
       "verification_source": "https://www.texashealth.org/Locations/texas-health-plano/THBHP",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.texashealth.org/Locations/texas-health-plano/THBHP",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted",
         "plans": [
           "Medicare"
@@ -3587,14 +3581,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.texashealth.org/Locations/texas-health-plano/THBHP",
           "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -3625,12 +3619,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/locations/plano/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://connectionswellnessgroup.com/locations/plano/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://connectionswellnessgroup.com/faqs/",
         "plans": [
           "Aetna",
@@ -3677,14 +3671,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://connectionswellnessgroup.com/locations/plano/",
           "https://connectionswellnessgroup.com/faqs/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -3715,12 +3709,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/locations/mckinney/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://connectionswellnessgroup.com/locations/mckinney/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://connectionswellnessgroup.com/faqs/",
         "plans": [
           "Aetna",
@@ -3767,14 +3761,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://connectionswellnessgroup.com/locations/mckinney/",
           "https://connectionswellnessgroup.com/faqs/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -3805,12 +3799,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/denton/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://connectionswellnessgroup.com/denton/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://connectionswellnessgroup.com/faqs/",
         "plans": [
           "Aetna",
@@ -3857,14 +3851,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://connectionswellnessgroup.com/denton/",
           "https://connectionswellnessgroup.com/faqs/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -3895,12 +3889,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Aetna, Evernorth (Cigna/Evernorth), Cigna, Magellan | Types: Commercial | Reflections shows major insurer networks on its site; confirm plan/product and authorization requirements with admissions.",
       "verification_source": "https://reflectionslifestyle.com/contact/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://reflectionslifestyle.com/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://reflectionslifestyle.com/",
         "plans": [
           "Aetna",
@@ -3927,18 +3921,18 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://reflectionslifestyle.com/contact/",
           "https://reflectionslifestyle.com/"
         ],
-        "status": "verified",
-        "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "status": "partially_verified",
+        "notes": "Phone not found on fetched source page. City not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
-          "city_on_page": true,
-          "org_on_page": true
+          "phone_on_page": false,
+          "city_on_page": false,
+          "org_on_page": false
         }
       },
       "verification_wave": 2
@@ -3965,12 +3959,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Aetna, Ambetter, Blue Cross Blue Shield, Baylor Scott & White, Cigna, Humana, UnitedHealthcare | Types: Commercial (in-network) | Does not accept Medicaid.",
       "verification_source": "Bricolage Behavioral Health IOP: https://bricolagebehavioral.com/our-services/intensive-outpatient-therapy/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://bricolagebehavioral.com/our-services/intensive-outpatient-therapy/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://bricolagebehavioral.com/frequently-asked-questions/",
         "plans": [
           "Aetna",
@@ -3995,14 +3989,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://bricolagebehavioral.com/our-services/intensive-outpatient-therapy/",
           "https://bricolagebehavioral.com/frequently-asked-questions/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -4034,12 +4028,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Most major commercial insurance, Medicaid | Types: Commercial, Medicaid | Hours Mon–Fri 8:00 AM–5:00 PM per location page. Call to verify plan.",
       "verification_source": "Carrus Care: https://www.carruscarebehavioral.com/flowermound",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carruscarebehavioral.com/flowermound",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carruscarebehavioral.com/flowermound",
         "plans": [],
         "types": [
@@ -4060,15 +4054,15 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carruscarebehavioral.com/flowermound"
         ],
         "status": "partially_verified",
-        "notes": "Some fields could not be confirmed automatically.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "notes": "Phone not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
+          "phone_on_page": false,
           "city_on_page": true,
           "org_on_page": true
         }
@@ -4098,12 +4092,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Aetna, Evernorth (Cigna/Evernorth), Cigna, Magellan | Types: Commercial | Reflections shows major insurer networks on its site; confirm plan/product and authorization requirements with admissions.",
       "verification_source": "https://reflectionslifestyle.com/contact/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://reflectionslifestyle.com/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://reflectionslifestyle.com/",
         "plans": [
           "Aetna",
@@ -4130,18 +4124,18 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://reflectionslifestyle.com/contact/",
           "https://reflectionslifestyle.com/"
         ],
-        "status": "verified",
-        "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "status": "partially_verified",
+        "notes": "Phone not found on fetched source page. City not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
-          "city_on_page": true,
-          "org_on_page": true
+          "phone_on_page": false,
+          "city_on_page": false,
+          "org_on_page": false
         }
       },
       "verification_wave": 3
@@ -4169,12 +4163,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Medicare, TRICARE, Cigna, Humana, Blue Cross Blue Shield, Aetna, Traditional Medicaid (under 21), CHIP (under 21) | Types: Commercial (most major), Medicare, Military (TRICARE), Medicaid/CHIP (under 21) | Millwood states it is in-network with most major insurers and notes Traditional Medicaid/CHIP for patients under 21; marketplace/managed Medicaid/managed Medicare may be covered.",
       "verification_source": "https://ubhdenton.com/treatment-services/teens/outpatient-services/",
-      "last_verified": "2026-05-18",
+      "last_verified": "2026-12-21",
       "website": "https://ubhdenton.com/treatment-services/teens/outpatient-services/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-05-18",
+        "last_verified": "2026-12-21",
         "source_url": "https://millwoodhospital.com/admissions/insurance-information/",
         "plans": [
           "Aetna",
@@ -4216,21 +4210,19 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-05-18",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://ubhdenton.com/treatment-services/teens/outpatient-services/",
           "https://millwoodhospital.com/admissions/insurance-information/"
         ],
         "status": "verified",
-        "notes": "Source site refused the automated fetch (403 bot protection; 403 bot protection). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "notes": "Core fields match official source URLs fetched during audit.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": false,
+          "phone_on_page": true,
           "city_on_page": true,
-          "org_on_page": false
-        },
-        "last_attempted_at": "2026-09-21",
-        "hold_reason": "bot_blocked"
+          "org_on_page": true
+        }
       },
       "verification_wave": 5
     },
@@ -4257,12 +4249,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Most major commercial insurance, Medicaid | Types: Commercial, Medicaid | Hours Mon–Fri 8:00 AM–5:00 PM per location page. Call to verify plan.",
       "verification_source": "Carrus Care: https://www.carruscarebehavioral.com/plano",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carruscarebehavioral.com/plano",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carruscarebehavioral.com/plano",
         "plans": [],
         "types": [
@@ -4283,15 +4275,15 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carruscarebehavioral.com/plano"
         ],
         "status": "partially_verified",
-        "notes": "Some fields could not be confirmed automatically.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "notes": "Phone not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
+          "phone_on_page": false,
           "city_on_page": true,
           "org_on_page": true
         }
@@ -4320,12 +4312,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "In-network with most major commercial plans per basepointacademy.com/insurance/; call 972-357-1749 to verify benefits for your plan.",
       "verification_source": "BasePoint Academy McKinney: https://basepointacademy.com/locations/mckinney/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://basepointacademy.com/locations/mckinney/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://basepointacademy.com/insurance/",
         "plans": [
           "Aetna",
@@ -4361,14 +4353,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://basepointacademy.com/locations/mckinney/",
           "https://basepointacademy.com/insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -4399,12 +4391,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "In-network with most major commercial plans per basepointacademy.com/insurance/; call 972-357-1749 to verify benefits for your plan.",
       "verification_source": "BasePoint Academy Frisco: https://basepointacademy.com/locations/frisco/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://basepointacademy.com/locations/frisco/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://basepointacademy.com/insurance/",
         "plans": [
           "Aetna",
@@ -4440,14 +4432,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://basepointacademy.com/locations/frisco/",
           "https://basepointacademy.com/insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -4479,12 +4471,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Most major commercial insurance, Medicaid | Types: Commercial, Medicaid | Hours Mon–Fri 8:00 AM–5:00 PM per location page. Call to verify plan.",
       "verification_source": "Carrus Care: https://www.carruscarebehavioral.com/mckinney",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carruscarebehavioral.com/mckinney",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carruscarebehavioral.com/mckinney",
         "plans": [],
         "types": [
@@ -4505,13 +4497,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carruscarebehavioral.com/mckinney"
         ],
         "status": "partially_verified",
         "notes": "Phone not found on fetched source page.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": true,
@@ -4542,12 +4534,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Aetna, Evernorth (Cigna/Evernorth), Cigna, Magellan | Types: Commercial | Reflections shows major insurer networks on its site; confirm plan/product and authorization requirements with admissions.",
       "verification_source": "https://reflectionslifestyle.com/contact/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://reflectionslifestyle.com/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://reflectionslifestyle.com/",
         "plans": [
           "Aetna",
@@ -4574,18 +4566,18 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://reflectionslifestyle.com/contact/",
           "https://reflectionslifestyle.com/"
         ],
-        "status": "verified",
-        "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "status": "partially_verified",
+        "notes": "Phone not found on fetched source page. City not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
-          "city_on_page": true,
-          "org_on_page": true
+          "phone_on_page": false,
+          "city_on_page": false,
+          "org_on_page": false
         }
       },
       "verification_wave": 3
@@ -4613,12 +4605,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Most major commercial insurance, Medicaid | Types: Commercial, Medicaid | Hours Mon–Fri 8:00 AM–5:00 PM per location page. Call to verify plan.",
       "verification_source": "Carrus Care: https://www.carruscarebehavioral.com/friscotx",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carruscarebehavioral.com/friscotx",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carruscarebehavioral.com/friscotx",
         "plans": [],
         "types": [
@@ -4639,13 +4631,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carruscarebehavioral.com/friscotx"
         ],
         "status": "partially_verified",
         "notes": "Phone not found on fetched source page.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": true,
@@ -4676,12 +4668,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Medicare, TRICARE, Cigna, Humana, Blue Cross Blue Shield, Aetna, Traditional Medicaid (under 21), CHIP (under 21) | Types: Commercial (most major), Medicare, Military (TRICARE), Medicaid/CHIP (under 21) | Millwood states it is in-network with most major insurers and notes Traditional Medicaid/CHIP for patients under 21; marketplace/managed Medicaid/managed Medicare may be covered.",
       "verification_source": "https://millwoodhospital.com/locations/branches-excel-fort-worth/",
-      "last_verified": "2026-05-18",
+      "last_verified": "2026-12-21",
       "website": "https://millwoodhospital.com/locations/branches-excel-fort-worth/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-05-18",
+        "last_verified": "2026-12-21",
         "source_url": "https://millwoodhospital.com/admissions/insurance-information/",
         "plans": [
           "Aetna",
@@ -4723,21 +4715,19 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-05-18",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://millwoodhospital.com/locations/branches-excel-fort-worth/",
           "https://millwoodhospital.com/admissions/insurance-information/"
         ],
         "status": "verified",
-        "notes": "Source site refused the automated fetch (403 bot protection; 403 bot protection). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "notes": "Core fields match official source URLs fetched during audit.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": false,
-          "city_on_page": false,
-          "org_on_page": false
-        },
-        "last_attempted_at": "2026-09-21",
-        "hold_reason": "bot_blocked"
+          "phone_on_page": true,
+          "city_on_page": true,
+          "org_on_page": true
+        }
       },
       "verification_wave": 5
     },
@@ -4763,12 +4753,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Most major insurance providers (in-network) | Types: Commercial (most major), Out-of-network sometimes possible | Mesa Springs states it is in-network with most major insurers and can sometimes work out-of-network; call to confirm coverage.",
       "verification_source": "https://www.mesasprings.com/locations/innovations-locations/fort-worth-camp-bowie-blvd/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.mesasprings.com/locations/innovations-locations/fort-worth-camp-bowie-blvd/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.mesasprings.com/resources/accepted-insurance/",
         "plans": [],
         "types": [
@@ -4789,14 +4779,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.mesasprings.com/locations/innovations-locations/fort-worth-camp-bowie-blvd/",
           "https://www.mesasprings.com/resources/accepted-insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -4827,12 +4817,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Most major insurance providers (in-network) | Types: Commercial (most major), Out-of-network sometimes possible | Mesa Springs states it is in-network with most major insurers and can sometimes work out-of-network; call to confirm coverage.",
       "verification_source": "https://www.mesasprings.com/locations/innovations-locations/arlington-tx/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.mesasprings.com/locations/innovations-locations/arlington-tx/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.mesasprings.com/resources/accepted-insurance/",
         "plans": [],
         "types": [
@@ -4853,14 +4843,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.mesasprings.com/locations/innovations-locations/arlington-tx/",
           "https://www.mesasprings.com/resources/accepted-insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -4891,10 +4881,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Aetna, Blue Cross Blue Shield, ChampVA, Cigna, Magellan, Meritain Health, Optum, TRICARE, UMR, UnitedHealthcare, Aetna Better Health, Ambetter from Superior HealthPlan, Cook Children’s Health Plan, Molina Medicaid, Parkland Community Health Plan, Superior HealthPlan, WellPoint | Types: Commercial, Medicaid/CHIP plans (listed), Military/Veterans (TRICARE, ChampVA)",
       "verification_source": "https://mindabovematter.com/contact-us/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.mindabovematter.com/help-faqs",
         "plans": [
           "Aetna",
@@ -4950,14 +4940,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://mindabovematter.com/contact-us/",
           "https://www.mindabovematter.com/help-faqs"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -4988,10 +4978,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Aetna, Blue Cross Blue Shield, ChampVA, Cigna, Magellan, Meritain Health, Optum, TRICARE, UMR, UnitedHealthcare, Aetna Better Health, Ambetter from Superior HealthPlan, Cook Children’s Health Plan, Molina Medicaid, Parkland Community Health Plan, Superior HealthPlan, WellPoint | Types: Commercial, Medicaid/CHIP plans (listed), Military/Veterans (TRICARE, ChampVA)",
       "verification_source": "https://mindabovematter.com/contact-us/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.mindabovematter.com/help-faqs",
         "plans": [
           "Aetna",
@@ -5047,14 +5037,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://mindabovematter.com/contact-us/",
           "https://www.mindabovematter.com/help-faqs"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -5085,12 +5075,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/locations/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://connectionswellnessgroup.com/locations/keller/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://connectionswellnessgroup.com/faqs/",
         "plans": [
           "Aetna",
@@ -5137,7 +5127,7 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://connectionswellnessgroup.com/locations/",
           "https://connectionswellnessgroup.com/locations/keller/",
@@ -5145,7 +5135,7 @@
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -5176,12 +5166,12 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/locations/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://connectionswellnessgroup.com/locations/mansfield/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://connectionswellnessgroup.com/faqs/",
         "plans": [
           "Aetna",
@@ -5228,7 +5218,7 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://connectionswellnessgroup.com/locations/",
           "https://connectionswellnessgroup.com/locations/mansfield/",
@@ -5236,7 +5226,7 @@
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -5268,10 +5258,10 @@
       "transportation_available": "N/A",
       "insurance_notes": "Plans: UnitedHealthcare, Cigna, Blue Cross Blue Shield, Aetna, Anthem, Humana, TRICARE, Medicaid (in select states) | Types: Commercial (most major), Military (TRICARE), Medicaid (select states) | Charlie Health FAQ lists major in-network insurers; Medicaid coverage depends on state/program—verify with admissions.",
       "verification_source": "https://www.charliehealth.com/contact-us",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.charliehealth.com/faqs",
         "plans": [
           "Aetna",
@@ -5313,7 +5303,7 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.charliehealth.com/contact-us",
           "https://www.charliehealth.com/",
@@ -5321,7 +5311,7 @@
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -5353,10 +5343,10 @@
       "transportation_available": "N/A",
       "insurance_notes": "In-network with most major commercial plans per basepointacademy.com/insurance/; call 972-357-1749 to verify benefits for your plan.",
       "verification_source": "BasePoint Academy Virtual: https://basepointacademy.com/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://basepointacademy.com/insurance/",
         "plans": [
           "Aetna",
@@ -5394,14 +5384,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://basepointacademy.com/",
           "https://basepointacademy.com/insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -5433,10 +5423,10 @@
       "transportation_available": "N/A",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/services/virtual-care/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://connectionswellnessgroup.com/",
         "plans": [
           "Aetna",
@@ -5485,14 +5475,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://connectionswellnessgroup.com/services/virtual-care/",
           "https://connectionswellnessgroup.com/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -5523,12 +5513,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "In-network with most major commercial plans per basepointacademy.com/insurance/; call 972-357-1749 to verify benefits for your plan.",
       "verification_source": "BasePoint Academy Forney: https://basepointacademy.com/locations/forney/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://basepointacademy.com/locations/forney/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://basepointacademy.com/insurance/",
         "plans": [
           "Aetna",
@@ -5564,14 +5554,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://basepointacademy.com/locations/forney/",
           "https://basepointacademy.com/insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -5602,10 +5592,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: See Texas Health 'Insurance Plans Accepted' list (many commercial, Medicare Advantage, and Medicaid/CHIP plans) | Types: Commercial, Medicare (incl. Medicare Advantage), Medicaid/CHIP (varies by plan/service area) | Texas Health publishes an extensive accepted-insurance list; confirm plan/product and facility/physician network before scheduling.",
       "verification_source": "https://www.texashealth.org/Locations/texas-health-rockwall/THBHCRW",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted",
         "plans": [
           "Medicare"
@@ -5631,14 +5621,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.texashealth.org/Locations/texas-health-rockwall/THBHCRW",
           "https://www.texashealth.org/Costs-and-Billing/Insurance-Plans-Accepted"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -5669,10 +5659,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Aetna, Cigna, TRICARE, Magellan, Humana, Optum, UnitedHealthcare (incl. UMR, All Savers, United Shared Services, etc.), Baylor Scott & White Health Plan, Bright HealthCare, Behavioral Health Systems | Types: Commercial, Military (TRICARE) | Connections notes they do not accept Oscar plans; TRICARE PHP/IOP may require referral for in-network benefits.",
       "verification_source": "https://connectionswellnessgroup.com/locations/rockwall/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://connectionswellnessgroup.com/faqs/",
         "plans": [
           "Aetna",
@@ -5719,14 +5709,14 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://connectionswellnessgroup.com/locations/rockwall/",
           "https://connectionswellnessgroup.com/faqs/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -5758,12 +5748,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Most major commercial insurance, Medicaid | Types: Commercial, Medicaid | Hours Mon–Fri 8:00 AM–5:00 PM per location page. Call to verify plan.",
       "verification_source": "Carrus Care: https://www.carruscarebehavioral.com/sherman",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carruscarebehavioral.com/sherman",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carruscarebehavioral.com/sherman",
         "plans": [],
         "types": [
@@ -5784,13 +5774,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carruscarebehavioral.com/sherman"
         ],
         "status": "partially_verified",
         "notes": "Phone not found on fetched source page.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": true,
@@ -5822,12 +5812,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Most major commercial insurance, Medicaid | Types: Commercial, Medicaid | Hours Mon–Fri 8:00 AM–5:00 PM per location page. Call to verify plan.",
       "verification_source": "Carrus Care: https://www.carruscarebehavioral.com/mansfield",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carruscarebehavioral.com/mansfield",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carruscarebehavioral.com/mansfield",
         "plans": [],
         "types": [
@@ -5848,15 +5838,15 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carruscarebehavioral.com/mansfield"
         ],
         "status": "partially_verified",
-        "notes": "Some fields could not be confirmed automatically.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "notes": "Phone not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
+          "phone_on_page": false,
           "city_on_page": true,
           "org_on_page": true
         }
@@ -5886,12 +5876,12 @@
       "transportation_available": "Yes",
       "insurance_notes": "Plans: Most major commercial insurance, Medicaid | Types: Commercial, Medicaid | Hours Mon–Fri 8:00 AM–5:00 PM per location page. Call to verify plan.",
       "verification_source": "Carrus Care: https://www.carruscarebehavioral.com/keller",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.carruscarebehavioral.com/keller",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carruscarebehavioral.com/keller",
         "plans": [],
         "types": [
@@ -5912,15 +5902,15 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carruscarebehavioral.com/keller"
         ],
         "status": "partially_verified",
-        "notes": "Some fields could not be confirmed automatically.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "notes": "Phone not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
+          "phone_on_page": false,
           "city_on_page": true,
           "org_on_page": true
         }
@@ -5950,10 +5940,10 @@
       "transportation_available": "Yes",
       "insurance_notes": "In-network with most major commercial plans per basepointacademy.com/insurance/; call 972-357-1749 to verify benefits for your plan.",
       "verification_source": "BasePoint Academy Arlington: https://basepointacademy.com/locations/arlington/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://basepointacademy.com/insurance/",
         "plans": [
           "Aetna",
@@ -5990,14 +5980,14 @@
       ],
       "website": "https://basepointacademy.com/locations/arlington/",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://basepointacademy.com/locations/arlington/",
           "https://basepointacademy.com/insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -6046,13 +6036,13 @@
         ],
         "status": "verified",
         "notes": "Source site refused the automated fetch (403 bot protection). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": false,
           "org_on_page": false
         },
-        "last_attempted_at": "2026-09-21",
+        "last_attempted_at": "2026-12-21",
         "hold_reason": "bot_blocked"
       },
       "verification_wave": 2
@@ -6079,10 +6069,10 @@
       "transportation_available": "N/A",
       "insurance_notes": "N/A (not an insurance-billed service)",
       "verification_source": "https://www.lifepathsystems.org/get-help/crisis-services/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "not_applicable",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://www.lifepathsystems.org/get-help/crisis-services/",
       "website_domain": "lifepathsystems.org",
@@ -6090,13 +6080,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.lifepathsystems.org/get-help/crisis-services/"
         ],
         "status": "verified",
         "notes": "Crisis/navigation entry; contact and hours should be confirmed by phone.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -6127,10 +6117,10 @@
       "transportation_available": "N/A",
       "insurance_notes": "N/A (not an insurance-billed service)",
       "verification_source": "https://www.dentoncounty.gov/466/Involuntary-Mental-Health-Commitments",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "not_applicable",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://www.dentoncounty.gov/466/Involuntary-Mental-Health-Commitments",
       "website_domain": "dentoncounty.gov",
@@ -6138,13 +6128,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.dentoncounty.gov/466/Involuntary-Mental-Health-Commitments"
         ],
         "status": "verified",
         "notes": "Crisis/navigation entry; contact and hours should be confirmed by phone.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": false,
@@ -6175,12 +6165,12 @@
       "transportation_available": "N/A",
       "insurance_notes": "N/A (not an insurance-billed service)",
       "verification_source": "https://mhmrtarrant.org/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://mhmrtarrant.org/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "not_applicable",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://mhmrtarrant.org/",
       "website_domain": "mhmrtarrant.org",
@@ -6188,13 +6178,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://mhmrtarrant.org/"
         ],
         "status": "verified",
         "notes": "Crisis/navigation entry; contact and hours should be confirmed by phone.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": false,
@@ -6225,10 +6215,10 @@
       "transportation_available": "N/A",
       "insurance_notes": "N/A (not an insurance-billed service)",
       "verification_source": "https://www.lakesregional.org/get-help/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "not_applicable",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://www.lakesregional.org/get-help/",
       "website_domain": "lakesregional.org",
@@ -6236,13 +6226,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.lakesregional.org/get-help/"
         ],
         "status": "verified",
         "notes": "Crisis/navigation entry; contact and hours should be confirmed by phone.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -6273,10 +6263,10 @@
       "transportation_available": "N/A",
       "insurance_notes": "N/A (not an insurance-billed service)",
       "verification_source": "Official 988 Lifeline site: https://988lifeline.org/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "not_applicable",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://988lifeline.org/",
       "website_domain": "988lifeline.org",
@@ -6284,13 +6274,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://988lifeline.org/"
         ],
         "status": "verified",
         "notes": "Crisis/navigation entry; contact and hours should be confirmed by phone.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": true,
@@ -6321,12 +6311,12 @@
       "transportation_available": "N/A",
       "insurance_notes": "N/A (not an insurance-billed service)",
       "verification_source": "https://www.thetrevorproject.org/get-help/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.thetrevorproject.org/get-help/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "not_applicable",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://www.thetrevorproject.org/get-help/",
       "website_domain": "thetrevorproject.org",
@@ -6334,13 +6324,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.thetrevorproject.org/get-help/"
         ],
         "status": "verified",
         "notes": "Crisis/navigation entry; contact and hours should be confirmed by phone.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -6371,12 +6361,12 @@
       "transportation_available": "N/A",
       "insurance_notes": "N/A (not an insurance-billed service)",
       "verification_source": "https://www.sccenter.org/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.sccenter.org/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "not_applicable",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://www.sccenter.org/",
       "website_domain": "sccenter.org",
@@ -6384,13 +6374,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.sccenter.org/"
         ],
         "status": "verified",
         "notes": "Crisis/navigation entry; contact and hours should be confirmed by phone.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -6421,12 +6411,12 @@
       "transportation_available": "N/A",
       "insurance_notes": "N/A (not an insurance-billed service)",
       "verification_source": "https://www.crisistextline.org/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "website": "https://www.crisistextline.org/",
       "data_quality": "Verified on official provider site",
       "accepted_insurance": {
         "status": "not_applicable",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://www.crisistextline.org/",
       "website_domain": "crisistextline.org",
@@ -6434,13 +6424,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.crisistextline.org/"
         ],
         "status": "verified",
         "notes": "Crisis/navigation entry; contact and hours should be confirmed by phone.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": true,
@@ -6470,10 +6460,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "N/A (not an insurance-billed service)",
       "verification_source": "https://sabhc.org/contact-us/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "not_applicable",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://sabhc.org/contact-us/",
       "website_domain": "sabhc.org",
@@ -6481,13 +6471,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://sabhc.org/contact-us/"
         ],
         "status": "verified",
         "notes": "Crisis/navigation entry; contact and hours should be confirmed by phone.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -6523,10 +6513,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "N/A (not an insurance-billed service)",
       "verification_source": "https://www.lifepathsystems.org/connect-with-us/contact-us/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "not_applicable",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://www.lifepathsystems.org/connect-with-us/contact-us/",
       "website_domain": "lifepathsystems.org",
@@ -6534,13 +6524,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.lifepathsystems.org/connect-with-us/contact-us/"
         ],
         "status": "verified",
         "notes": "Crisis/navigation entry; contact and hours should be confirmed by phone.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -6570,10 +6560,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "N/A (not an insurance-billed service)",
       "verification_source": "https://www.dentoncounty.gov/466/Involuntary-Mental-Health-Commitments",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "not_applicable",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://www.dentoncounty.gov/466/Involuntary-Mental-Health-Commitments",
       "website_domain": "dentoncounty.gov",
@@ -6581,13 +6571,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.dentoncounty.gov/466/Involuntary-Mental-Health-Commitments"
         ],
         "status": "verified",
         "notes": "Crisis/navigation entry; contact and hours should be confirmed by phone.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -6619,10 +6609,10 @@
       "transportation_available": "Unknown",
       "insurance_notes": "N/A (not an insurance-billed service)",
       "verification_source": "https://www.metrocareservices.org/contact-us/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "accepted_insurance": {
         "status": "not_applicable",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://www.metrocareservices.org/contact-us/",
       "website_domain": "metrocareservices.org",
@@ -6630,13 +6620,13 @@
         "mental_health"
       ],
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.metrocareservices.org/contact-us/"
         ],
         "status": "verified",
         "notes": "Crisis/navigation entry; contact and hours should be confirmed by phone.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -6668,13 +6658,13 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Accepts insurance per Children’s Health; contracted plans vary by service—confirm at childrens.com billing/insurance.",
       "verification_source": "Children's Health Eating Disorders: https://www.childrens.com/specialties-services/specialty-centers-and-programs/psychiatry-and-psychology/conditions-and-programs/eating-disorders",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "service_domains": [
         "eating_disorders"
       ],
       "accepted_insurance": {
         "status": "varies_by_service",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.childrens.com/patient-families/billing-and-insurance",
         "notes": "Contracted plans vary; verify plan/product with Children’s Health billing."
       },
@@ -6682,14 +6672,14 @@
       "website_domain": "childrens.com",
       "website": "https://www.childrens.com/specialties-services/specialty-centers-and-programs/psychiatry-and-psychology/conditions-and-programs/eating-disorders",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.childrens.com/specialties-services/specialty-centers-and-programs/psychiatry-and-psychology/conditions-and-programs/eating-disorders",
           "https://www.childrens.com/patient-families/billing-and-insurance"
         ],
         "status": "partially_verified",
         "notes": "Insurance varies by service/location; confirm with provider.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -6721,14 +6711,14 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Contact clinic for insurance and fees; not listed on public pages reviewed.",
       "verification_source": "Walker Wellness contact: https://www.walkerwellness.com/contact-us/",
-      "last_verified": "2026-05-18",
+      "last_verified": "2026-12-21",
       "service_domains": [
         "eating_disorders",
         "mental_health"
       ],
       "accepted_insurance": {
         "status": "contact_for_info",
-        "last_verified": "2026-05-18",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.walkerwellness.com/contact-us/",
         "notes": "Call 214-549-2901 for insurance and program availability."
       },
@@ -6736,21 +6726,19 @@
       "website_domain": "walkerwellness.com",
       "website": "https://www.walkerwellness.com/about-us/",
       "verification": {
-        "last_verified_at": "2026-05-18",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.walkerwellness.com/contact-us/",
           "https://www.walkerwellness.com/about-us/"
         ],
         "status": "partially_verified",
-        "notes": "Source site refused the automated fetch (403 bot protection; 403 bot protection). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "notes": "Phone not found on fetched source page. City not found on fetched source page. Insurance details require call to admissions.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": false,
           "org_on_page": false
-        },
-        "last_attempted_at": "2026-09-21",
-        "hold_reason": "bot_blocked"
+        }
       },
       "verification_wave": 7
     },
@@ -6777,13 +6765,13 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Blue Cross Blue Shield, Beacon, HealthNet, Humana, Optum, TRICARE (per location page; list changes—verify).",
       "verification_source": "Center for Discovery Plano: https://www.centerfordiscovery.com/locations/plano/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "service_domains": [
         "eating_disorders"
       ],
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.centerfordiscovery.com/locations/plano/",
         "plans": [
           "Blue Cross Blue Shield",
@@ -6807,13 +6795,13 @@
       "website_domain": "centerfordiscovery.com",
       "website": "https://www.centerfordiscovery.com/locations/plano/",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.centerfordiscovery.com/locations/plano/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -6865,13 +6853,13 @@
         ],
         "status": "verified",
         "notes": "Source site refused the automated fetch (429 rate limited; 429 rate limited). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": false,
           "org_on_page": false
         },
-        "last_attempted_at": "2026-09-21",
+        "last_attempted_at": "2026-12-21",
         "hold_reason": "bot_blocked"
       },
       "verification_wave": 7
@@ -6899,21 +6887,21 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Call 855-808-4213 for insurance verification and program eligibility.",
       "verification_source": "Eating Disorder Solutions locations: https://eatingdisordersolutions.com/locations/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "verification_source_url": "https://www.eatingdisordersolutions.com",
       "service_domains": [
         "eating_disorders"
       ],
       "accepted_insurance": {
         "status": "contact_for_info",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://eatingdisordersolutions.com/locations/",
         "notes": "Insurance verification required; primary residential campus in Weatherford."
       },
       "website_url": "https://eatingdisordersolutions.com/locations/dallas/",
       "website_domain": "eatingdisordersolutions.com",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://eatingdisordersolutions.com/locations/",
           "https://www.eatingdisordersolutions.com",
@@ -6921,7 +6909,7 @@
         ],
         "status": "partially_verified",
         "notes": "Insurance details require call to admissions.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -6954,25 +6942,25 @@
       "transportation_available": "Unknown",
       "insurance_notes": "See Children's Health contracted insurance plans",
       "verification_source": "Children's Health Teen Recovery Program: https://www.childrens.com/specialties-services/specialty-centers-and-programs/psychiatry-and-psychology/conditions-and-programs/teen-recovery-program",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "service_domains": [
         "co_occurring",
         "substance_use"
       ],
       "accepted_insurance": {
         "status": "varies_by_service",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://www.childrens.com/specialties-services/specialty-centers-and-programs/psychiatry-and-psychology/conditions-and-programs/teen-recovery-program",
       "website_domain": "childrens.com",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.childrens.com/specialties-services/specialty-centers-and-programs/psychiatry-and-psychology/conditions-and-programs/teen-recovery-program"
         ],
         "status": "partially_verified",
         "notes": "Insurance varies by service/location; confirm with provider.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -7004,18 +6992,18 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Contact for insurance information",
       "verification_source": "Youth180 contact: https://www.youth180tx.org/contactus",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "service_domains": [
         "substance_use"
       ],
       "accepted_insurance": {
         "status": "contact_for_info",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://www.youth180tx.org/contactus",
       "website_domain": "youth180tx.org",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.youth180tx.org/contactus",
           "https://www.youth180tx.org/",
@@ -7023,7 +7011,7 @@
         ],
         "status": "partially_verified",
         "notes": "Insurance details require call to admissions.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -7056,13 +7044,13 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Accepts private insurance and sliding fee scale per third-party directories; call 844-564-0712 to verify your plan.",
       "verification_source": "Grace Counseling adolescent IOP: https://www.grace-counseling.com/addiction-treatment-center-programs-tx/iop-for-adolescents/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "service_domains": [
         "substance_use"
       ],
       "accepted_insurance": {
         "status": "contact_for_info",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.grace-counseling.com/addiction-treatment-center-programs-tx/iop-for-adolescents/",
         "notes": "Confirm in-network plans with admissions; sliding scale may be available."
       },
@@ -7071,19 +7059,19 @@
       "verification_source_url": "https://www.grace-counseling.com/",
       "website": "https://www.grace-counseling.com/addiction-treatment-center-programs-tx/iop-for-adolescents/",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.grace-counseling.com/addiction-treatment-center-programs-tx/iop-for-adolescents/",
           "https://www.grace-counseling.com/",
           "https://www.grace-counseling.com/about-grace-counseling/grace-counseling-locations/lewisville/"
         ],
         "status": "partially_verified",
-        "notes": "Phone not found on fetched source page. City not found on fetched source page. Insurance details require call to admissions. Source page returned no readable content; manual browser check advised.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "notes": "Insurance details require call to admissions.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": false,
-          "city_on_page": false,
-          "org_on_page": false
+          "phone_on_page": true,
+          "city_on_page": true,
+          "org_on_page": true
         }
       },
       "verification_wave": 7
@@ -7110,24 +7098,24 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Contact for insurance information",
       "verification_source": "Imagine Programs: https://imagineprograms.net/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "service_domains": [
         "substance_use"
       ],
       "accepted_insurance": {
         "status": "contact_for_info",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://imagineprograms.net/",
       "website_domain": "imagineprograms.net",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://imagineprograms.net/"
         ],
         "status": "partially_verified",
         "notes": "Insurance details require call to admissions.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -7160,14 +7148,14 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Most major insurance providers (in-network) | Types: Commercial (most major), Out-of-network sometimes possible | Carrollton Springs states it is in-network with most major insurers and can sometimes work out-of-network; call to confirm coverage.",
       "verification_source": "https://www.carrolltonsprings.com/locations/mckinney-tx/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "service_domains": [
         "co_occurring",
         "substance_use"
       ],
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carrolltonsprings.com/resources/accepted-insurance/",
         "plans": [],
         "types": [
@@ -7187,14 +7175,14 @@
       "website": "https://www.carrolltonsprings.com/locations/mckinney-tx/",
       "data_quality": "Verified on official provider site",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carrolltonsprings.com/locations/mckinney-tx/",
           "https://www.carrolltonsprings.com/resources/accepted-insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -7226,14 +7214,14 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Plans: Most major insurance providers (in-network) | Types: Commercial (most major), Out-of-network sometimes possible | Carrollton Springs states it is in-network with most major insurers and can sometimes work out-of-network; call to confirm coverage.",
       "verification_source": "https://www.carrolltonsprings.com/locations/frisco-tx/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "service_domains": [
         "co_occurring",
         "substance_use"
       ],
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carrolltonsprings.com/resources/accepted-insurance/",
         "plans": [],
         "types": [
@@ -7253,14 +7241,14 @@
       "website": "https://www.carrolltonsprings.com/locations/frisco-tx/",
       "data_quality": "Verified on official provider site",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carrolltonsprings.com/locations/frisco-tx/",
           "https://www.carrolltonsprings.com/resources/accepted-insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -7304,14 +7292,14 @@
       "transportation_available": "Unknown",
       "insurance_notes": "In-network with most major commercial plans per basepointacademy.com/insurance/; call 972-357-1749 to verify benefits for your plan.",
       "verification_source": "BasePoint Academy Arlington: https://basepointacademy.com/locations/arlington/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "service_domains": [
         "co_occurring",
         "substance_use"
       ],
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://basepointacademy.com/insurance/",
         "notes": "BasePoint states in-network with most major insurance; verify plan and authorization.",
         "types": [
@@ -7325,14 +7313,14 @@
       "website_domain": "basepointacademy.com",
       "website": "https://basepointacademy.com/locations/arlington/",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://basepointacademy.com/locations/arlington/",
           "https://basepointacademy.com/insurance/"
         ],
         "status": "verified",
         "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -7364,14 +7352,14 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Accepts all insurance including Medicaid and Tricare",
       "verification_source": "https://www.carruscarebehavioral.com/plano",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "service_domains": [
         "co_occurring",
         "substance_use"
       ],
       "accepted_insurance": {
         "status": "verified_on_website",
-        "last_verified": "2026-09-21",
+        "last_verified": "2026-12-21",
         "source_url": "https://www.carruscarebehavioral.com/plano",
         "types": [
           "Commercial (all)",
@@ -7389,16 +7377,16 @@
       "verification_source_url": "https://www.carruscare.com/",
       "website": "https://www.carruscarebehavioral.com/plano",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.carruscarebehavioral.com/plano",
           "https://www.carruscare.com/"
         ],
-        "status": "verified",
-        "notes": "Core fields match official source URLs fetched during audit.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "status": "partially_verified",
+        "notes": "Phone not found on fetched source page.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
+          "phone_on_page": false,
           "city_on_page": true,
           "org_on_page": true
         }
@@ -7451,14 +7439,14 @@
           "https://fortbehavioral.com/contact-fort-behavioral-health-texas/"
         ],
         "status": "partially_verified",
-        "notes": "Source URL(s) failed this run only (strike 1 of 2): https://fortbehavioral.com/adolescent-treatment-program-fort-worth-tx/ (500). Prior verification held pending the next run.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "notes": "Source URL(s) failed this run only (strike 1 of 2): https://fortbehavioral.com/adolescent-treatment-program-fort-worth-tx/ (500); https://fortbehavioral.com/contact-fort-behavioral-health-texas/ (500). Prior verification held pending the next run.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": false,
           "org_on_page": false
         },
-        "last_attempted_at": "2026-09-21",
+        "last_attempted_at": "2026-12-21",
         "hold_reason": "url_failed_single_run"
       },
       "verification_wave": 4
@@ -7486,7 +7474,7 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Contact for insurance information",
       "verification_source": "Cenikor Odyssey House adolescent services: https://www.cenikor.org/adolescent-services/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "service_domains": [
         "substance_use"
       ],
@@ -7496,19 +7484,19 @@
       ],
       "accepted_insurance": {
         "status": "contact_for_info",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://www.cenikor.org/adolescent-services/",
       "website_domain": "cenikor.org",
       "website": "https://www.cenikor.org/adolescent-services/",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.cenikor.org/adolescent-services/"
         ],
         "status": "partially_verified",
         "notes": "Insurance details require call to admissions.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -7540,7 +7528,7 @@
       "transportation_available": "Unknown",
       "insurance_notes": "Contact for insurance information",
       "verification_source": "Sundown Ranch contact: https://sundownranchinc.com/contact/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "service_domains": [
         "substance_use"
       ],
@@ -7549,22 +7537,22 @@
       ],
       "accepted_insurance": {
         "status": "contact_for_info",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://sundownranchinc.com/contact/",
       "website_domain": "sundownranchinc.com",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://sundownranchinc.com/contact/"
         ],
         "status": "partially_verified",
-        "notes": "Insurance details require call to admissions.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "notes": "Phone not found on fetched source page. City not found on fetched source page. Insurance details require call to admissions.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
-          "city_on_page": true,
-          "org_on_page": true
+          "phone_on_page": false,
+          "city_on_page": false,
+          "org_on_page": false
         }
       },
       "verification_wave": 1
@@ -7598,7 +7586,7 @@
       "transportation_available": "Unknown",
       "insurance_notes": "States most major insurance, Medicaid, TRICARE on third-party profiles—call 866-650-5212 to verify.",
       "verification_source": "Clearfork Academy: https://clearforkacademy.com/contact/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "service_domains": [
         "substance_use"
       ],
@@ -7610,13 +7598,13 @@
       ],
       "accepted_insurance": {
         "status": "contact_for_info",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://clearforkacademy.com/",
       "website_domain": "clearforkacademy.com",
       "website": "https://www.clearforkacademy.com/",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://clearforkacademy.com/contact/",
           "https://clearforkacademy.com/",
@@ -7624,10 +7612,10 @@
           "https://clearforkacademy.com/admissions/"
         ],
         "status": "partially_verified",
-        "notes": "Insurance details require call to admissions.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "notes": "Phone not found on fetched source page. Insurance details require call to admissions.",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
-          "phone_on_page": true,
+          "phone_on_page": false,
           "city_on_page": true,
           "org_on_page": true
         }
@@ -7676,13 +7664,13 @@
         ],
         "status": "verified",
         "notes": "Source site refused the automated fetch (403 bot protection). This is not a verification — check the page in a browser. Prior verification held.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": false,
           "city_on_page": false,
           "org_on_page": false
         },
-        "last_attempted_at": "2026-09-21",
+        "last_attempted_at": "2026-12-21",
         "hold_reason": "bot_blocked"
       },
       "verification_wave": 0
@@ -7709,7 +7697,7 @@
       "transportation_available": "N/A",
       "insurance_notes": "N/A (not an insurance-billed service)",
       "verification_source": "MHMR of Tarrant County substance use / OSAR: https://mhmrtarrant.org/addiction-services/",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "service_domains": [
         "substance_use"
       ],
@@ -7718,19 +7706,19 @@
       ],
       "accepted_insurance": {
         "status": "not_applicable",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://mhmrtarrant.org/addiction-services/",
       "website_domain": "mhmrtarrant.org",
       "website": "https://mhmrtarrant.org/addiction-services/",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://mhmrtarrant.org/addiction-services/"
         ],
         "status": "verified",
         "notes": "Crisis/navigation entry; contact and hours should be confirmed by phone.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
@@ -7761,7 +7749,7 @@
       "transportation_available": "N/A",
       "insurance_notes": "N/A (not an insurance-billed service)",
       "verification_source": "East Texas Council on Alcoholism and Drug Abuse: https://www.etcada.com",
-      "last_verified": "2026-09-21",
+      "last_verified": "2026-12-21",
       "service_domains": [
         "substance_use"
       ],
@@ -7770,18 +7758,18 @@
       ],
       "accepted_insurance": {
         "status": "not_applicable",
-        "last_verified": "2026-09-21"
+        "last_verified": "2026-12-21"
       },
       "website_url": "https://www.etcada.com",
       "website_domain": "etcada.com",
       "verification": {
-        "last_verified_at": "2026-09-21",
+        "last_verified_at": "2026-12-21",
         "source_urls": [
           "https://www.etcada.com"
         ],
         "status": "verified",
         "notes": "Crisis/navigation entry; contact and hours should be confirmed by phone.",
-        "audited_at": "2026-09-21T16:45:03.763Z",
+        "audited_at": "2026-12-21T20:02:36.953Z",
         "signals": {
           "phone_on_page": true,
           "city_on_page": true,
